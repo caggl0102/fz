@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>教师工作台 - 福州大学城联合研究生院联合培养服务平台</title>
+  <meta
+    name="description"
+    content="教师工作台，展示授课提醒、导师团匹配、培养方案输出和咨询分析模块。"
+  />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body class="page-shell">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-logo">教</div>
+        <div>
+          <div class="brand-title">教师工作台</div>
+          <div class="brand-subtitle">福州大学城联合研究生院联合培养服务平台</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a class="nav-current" href="teacher.html">教师入口</a>
+        <a href="student.html">学生入口</a>
+        <a href="visitor.html">游客入口</a>
+      </nav>
+    </div>
+  </header>
+
+  <section
+    class="hero"
+    style="
+      background:
+        linear-gradient(180deg, rgba(7, 27, 58, 0.24), rgba(7, 27, 58, 0.88)),
+        linear-gradient(125deg, rgba(12,60,120,0.92), rgba(8,42,88,0.96)),
+        url('assets/images/teacher-hero.jpg') center/cover no-repeat;
+    "
+  >
+    <div class="container hero-inner">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge">教师端 · 联合培养服务 · 信息整合 · 工作支持</div>
+          <h1 class="hero-title">
+            面向来校授课与联合培养的
+            <span>教师工作台</span>
+          </h1>
+          <p class="hero-desc">
+            把授课提醒、导师团匹配、培养方案输出和咨询分析整合为统一界面，
+            更适合老师现场演示，也更像正式平台中的教师工作台页面。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#schedule">查看授课提醒</a>
+            <a class="btn btn-secondary" href="#mentor">查看导师团匹配</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <h3>本页已内置四个模块</h3>
+          <p>先把展示效果和交互逻辑做出来，后续补充真实数据时，直接替换页面里的数组即可。</p>
+
+          <div class="hero-stat-grid">
+            <div class="hero-stat">
+              <div class="num" id="heroTeacherCount">19</div>
+              <div class="label">示例授课教师条目</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">3</div>
+              <div class="label">三大学科交叉平台</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">2</div>
+              <div class="label">培养方案模板</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">4</div>
+              <div class="label">教师端核心功能</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="quick-grid">
+      <a class="quick-card" href="#schedule">
+        <div class="quick-icon">课</div>
+        <h3>授课提醒</h3>
+        <p>展示本周来校教师、课程、抵返日期、航班和住宿信息。</p>
+      </a>
+
+      <a class="quick-card" href="#mentor">
+        <div class="quick-icon">导</div>
+        <h3>导师团匹配</h3>
+        <p>按平台、研究方向和关键词检索导师团展示结果。</p>
+      </a>
+
+      <a class="quick-card" href="#plan">
+        <div class="quick-icon">方</div>
+        <h3>培养方案输出</h3>
+        <p>支持电子信息、材料与化工两套方案的摘要化展示。</p>
+      </a>
+
+      <a class="quick-card" href="#consult">
+        <div class="quick-icon">询</div>
+        <h3>咨询分析</h3>
+        <p>当前先保留页面位置，后面接匿名咨询样例数据即可。</p>
+      </a>
+    </div>
+  </div>
+
+  <section class="section" id="schedule">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">授课提醒</div>
+          <h2 class="section-title">本周天大教师来校授课提醒</h2>
+          <p class="section-desc">
+            先按授课台账样例做成教师端首版，支持按周切换查看行程、航班、课程和住宿安排。
+          </p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="segmented" id="weekTabs"></div>
+      </div>
+
+      <div class="summary-grid" id="scheduleSummary"></div>
+
+      <div class="card" style="padding: 22px;">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>姓名</th>
+                <th>单位</th>
+                <th>课程</th>
+                <th>工作任务</th>
+                <th>抵达日期</th>
+                <th>抵达航班</th>
+                <th>返程日期</th>
+                <th>返程航班</th>
+                <th>住宿安排</th>
+                <th>住宿天数</th>
+                <th>订票状态</th>
+              </tr>
+            </thead>
+            <tbody id="scheduleBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mentor">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">导师团匹配</div>
+          <h2 class="section-title">跨校导师团智能匹配</h2>
+          <p class="section-desc">
+            先把页面交互和展示样式搭起来，后面继续补导师数据时，只要往数组里加对象，不用重改结构。
+          </p>
+        </div>
+      </div>
+
+      <div class="panel-grid">
+        <aside class="filter-panel">
+          <h3>筛选条件</h3>
+
+          <div style="margin-bottom: 20px;">
+            <div style="margin-bottom: 10px; font-size: 14px; font-weight: 800;">平台选择</div>
+            <div class="chip-list" id="platformChips"></div>
+          </div>
+
+          <div style="margin-bottom: 20px;">
+            <div style="margin-bottom: 10px; font-size: 14px; font-weight: 800;">关键词检索</div>
+            <input type="text" id="mentorSearch" placeholder="输入研究方向、中心名称、关键词" />
+          </div>
+
+          <div>
+            <div style="margin-bottom: 10px; font-size: 14px; font-weight: 800;">常用关键词</div>
+            <div class="chip-list" id="keywordChips"></div>
+          </div>
+        </aside>
+
+        <div>
+          <div class="toolbar" style="justify-content: space-between;">
+            <div id="mentorCountText" style="font-size: 14px; color: var(--text-soft); font-weight: 800;">共 0 位导师</div>
+            <button class="seg-btn active" type="button" id="resetMentorBtn">重置筛选</button>
+          </div>
+
+          <div class="mentor-grid" id="mentorGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="plan">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">培养方案输出</div>
+          <h2 class="section-title">培养方案智能摘要</h2>
+          <p class="section-desc">
+            先做成适合演示的可视化摘要页，后面要接真正的对话式输出，也可以直接沿着这块扩展。
+          </p>
+        </div>
+      </div>
+
+      <div class="plan-layout">
+        <aside class="plan-menu">
+          <h3>选择专业</h3>
+          <div style="display: grid; gap: 12px;">
+            <button class="plan-btn active" type="button" data-plan="ee">电子信息</button>
+            <button class="plan-btn" type="button" data-plan="mc">材料与化工</button>
+          </div>
+        </aside>
+
+        <div class="card" id="planContent" style="padding: 28px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="consult">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">咨询分析</div>
+          <h2 class="section-title">学生咨询分析模块</h2>
+          <p class="section-desc">
+            这一块暂时没有匿名样例，所以先做成正式占位版，后面补数据后可以直接替换成图表。
+          </p>
+        </div>
+      </div>
+
+      <div class="consult-wrap">
+        <h3 style="margin: 0; font-size: 30px; line-height: 1.2;">待接入咨询样例数据</h3>
+        <p style="margin: 12px 0 0; color: rgba(255,255,255,0.78); max-width: 760px;">
+          当前先保留教师端第四个功能的页面位置。后续只要补入匿名咨询记录，就可以继续接入主题分类、关键词提取、热点问题占比和趋势视图。
+        </p>
+
+        <div class="consult-grid">
+          <div class="consult-card">
+            <h3>计划接入内容</h3>
+            <p>选课、导师、住宿、实验、跨校手续、奖助、学位要求等咨询主题都可以纳入这一页。</p>
+            <div class="placeholder-box">
+              咨询主题占比图<br />
+              后续可接柱状图 / 饼图 / 词云
+            </div>
+          </div>
+
+          <div class="consult-card">
+            <h3>当前状态</h3>
+            <p>页面结构和视觉风格已预留，后续只需补数据，不用改页面骨架。</p>
+            <div class="placeholder-box">
+              暂无匿名咨询样例<br />
+              可在后续版本继续补充
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">教师工作台</div>
+        <div>福州大学城联合研究生院联合培养服务平台</div>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="#schedule">授课提醒</a>
+        <a href="#mentor">导师团匹配</a>
+        <a href="#plan">培养方案输出</a>
+        <a href="#consult">咨询分析</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+  <script src="assets/js/site.js"></script>
+  <script>
+    const scheduleData = {
+      "10月第15周": [
+        {
+          name: "李敏",
+          school: "天津大学",
+          task: "教学授课",
+          course: "天线理论与技术",
+          arriveDate: "12.15",
+          arriveFlight: "MF8063",
+          leaveDate: "12.18",
+          leaveFlight: "MF8064",
+          stay: "12.15 - 12.18",
+          nights: 4,
+          ticket: "已通知"
+        },
+        {
+          name: "邱铁",
+          school: "天津大学",
+          task: "教学授课",
+          course: "计算机网络研究热点问题",
+          arriveDate: "12.17",
+          arriveFlight: "首都航空 JD5618",
+          leaveDate: "12.18",
+          leaveFlight: "厦航 MF8776",
+          stay: "12.17 - 12.18",
+          nights: 1,
+          ticket: "已通知"
+        },
+        {
+          name: "周晓波",
+          school: "天津大学",
+          task: "教学授课",
+          course: "计算机网络研究热点问题",
+          arriveDate: "12.18",
+          arriveFlight: "厦航 MF8034",
+          leaveDate: "12.19",
+          leaveFlight: "厦航 MF8137",
+          stay: "12.18 - 12.18",
+          nights: 1,
+          ticket: "已通知"
+        },
+        {
+          name: "徐天一",
+          school: "天津大学",
+          task: "教学授课",
+          course: "计算机网络研究热点问题",
+          arriveDate: "12.15",
+          arriveFlight: "厦航 MF8034",
+          leaveDate: "12.17",
+          leaveFlight: "厦航 MF8033",
+          stay: "12.15 - 12.16",
+          nights: 2,
+          ticket: "已通知"
+        },
+        {
+          name: "王灿",
+          school: "天津大学",
+          task: "教学授课",
+          course: "高级环境工程原理",
+          arriveDate: "12.16",
+          arriveFlight: "厦航 MF8138 / 改签青岛航 QW6043",
+          leaveDate: "12.17",
+          leaveFlight: "厦航 MF8137 / 改签青岛航 QW6044",
+          stay: "12.16 - 12.17",
+          nights: 1,
+          ticket: "已通知"
+        },
+        {
+          name: "张红霞",
+          school: "天津大学",
+          task: "教学授课",
+          course: "信息光学",
+          arriveDate: "12.16",
+          arriveFlight: "厦航 MF8034",
+          leaveDate: "12.19",
+          leaveFlight: "厦航 MF8137",
+          stay: "12.16 - 12.18",
+          nights: 3,
+          ticket: "已通知"
+        },
+        {
+          name: "张福民",
+          school: "天津大学",
+          task: "教学授课",
+          course: "现代测试信号处理",
+          arriveDate: "12.19",
+          arriveFlight: "青航 QW6043",
+          leaveDate: "12.21",
+          leaveFlight: "厦航 MF8191",
+          stay: "12.19 - 12.21",
+          nights: 3,
+          ticket: "已通知"
+        },
+        {
+          name: "王雨",
+          school: "天津大学",
+          task: "教学授课",
+          course: "可持续社区营造的理论及实践",
+          arriveDate: "12.19",
+          arriveFlight: "南航 CZ9419",
+          leaveDate: "12.25",
+          leaveFlight: "南航 CZ9420",
+          stay: "12.19 - 12.24",
+          nights: 6,
+          ticket: "已通知"
+        },
+        {
+          name: "胡超芳",
+          school: "天津大学",
+          task: "教学授课",
+          course: "自适应控制系统",
+          arriveDate: "12.19",
+          arriveFlight: "厦航 MF8034",
+          leaveDate: "12.21",
+          leaveFlight: "青岛航 QW6044",
+          stay: "12.19 - 12.21",
+          nights: 3,
+          ticket: "已通知"
+        },
+        {
+          name: "胡明列",
+          school: "天津大学",
+          task: "教学授课",
+          course: "光电子研究方法论",
+          arriveDate: "12.04",
+          arriveFlight: "老师自行订票",
+          leaveDate: "12.07",
+          leaveFlight: "老师自行订票",
+          stay: "12.04 - 12.07",
+          nights: 3,
+          ticket: "自行处理"
+        },
+        {
+          name: "左为",
+          school: "天津大学",
+          task: "教学授课",
+          course: "空间规划理论与实践",
+          arriveDate: "12.19",
+          arriveFlight: "厦航 MF8034",
+          leaveDate: "12.22",
+          leaveFlight: "福州航空 FU6601",
+          stay: "12.19 - 12.22",
+          nights: 3,
+          ticket: "已通知"
+        },
+        {
+          name: "池建成",
+          school: "大连理工大学",
+          task: "教学授课",
+          course: "计算机网络研究热点问题",
+          arriveDate: "12.16",
+          arriveFlight: "福州航空 FU6554",
+          leaveDate: "12.18",
+          leaveFlight: "自行订票",
+          stay: "12.16 - 12.17",
+          nights: 1,
+          ticket: "部分自行处理"
+        }
+      ],
+      "10月第16周": [
+        {
+          name: "姚桥峰",
+          school: "天津大学",
+          task: "教学授课",
+          course: "现代光谱技术",
+          arriveDate: "12.22",
+          arriveFlight: "厦门航空 MF8138",
+          leaveDate: "12.25",
+          leaveFlight: "厦门航空 MF8191",
+          stay: "12.22 - 12.25",
+          nights: 4,
+          ticket: "已通知"
+        },
+        {
+          name: "汪天洋",
+          school: "天津大学",
+          task: "教学授课",
+          course: "现代光谱技术",
+          arriveDate: "12.21",
+          arriveFlight: "青岛航 QW6043",
+          leaveDate: "12.23",
+          leaveFlight: "青岛航 QW6044",
+          stay: "12.21 - 12.23",
+          nights: 2,
+          ticket: "已通知"
+        },
+        {
+          name: "吕且妮",
+          school: "天津大学",
+          task: "教学授课",
+          course: "高等光学",
+          arriveDate: "12.21",
+          arriveFlight: "南方航空 CZ9419",
+          leaveDate: "12.28",
+          leaveFlight: "MF8191",
+          stay: "12.21 - 12.28",
+          nights: 7,
+          ticket: "已通知"
+        },
+        {
+          name: "戴海涛",
+          school: "天津大学",
+          task: "教学授课",
+          course: "高等光学",
+          arriveDate: "12.22",
+          arriveFlight: "厦航 MF8138",
+          leaveDate: "12.26",
+          leaveFlight: "MF8191",
+          stay: "12.22 - 12.26",
+          nights: 4,
+          ticket: "已通知"
+        },
+        {
+          name: "张巍",
+          school: "天津大学",
+          task: "教学授课",
+          course: "中国马克思主义与当代",
+          arriveDate: "12.25",
+          arriveFlight: "FU6516 / 改签厦航 MF8192",
+          leaveDate: "12.30",
+          leaveFlight: "MF8137",
+          stay: "12.25 - 12.29",
+          nights: 5,
+          ticket: "已通知"
+        },
+        {
+          name: "冀中",
+          school: "天津大学",
+          task: "教学授课",
+          course: "多媒体信息分析与检索（全英文）",
+          arriveDate: "12.26",
+          arriveFlight: "厦门航空 MF8192",
+          leaveDate: "12.29",
+          leaveFlight: "南方航空 CZ9420",
+          stay: "12.26 - 12.28",
+          nights: 3,
+          ticket: "已通知"
+        },
+        {
+          name: "程振洲",
+          school: "天津大学",
+          task: "教学授课",
+          course: "硅基光子学基础与前沿",
+          arriveDate: "12.26",
+          arriveFlight: "厦门航空 MF8138",
+          leaveDate: "12.28",
+          leaveFlight: "厦航 MF8191",
+          stay: "12.26 - 12.28",
+          nights: 3,
+          ticket: "已通知"
+        }
+      ]
+    };
+
+    const mentorData = [
+      {
+        name: "叶卉",
+        title: "教授",
+        school: "天津大学",
+        platform: "生物医药交叉平台",
+        center: "生物医药交叉平台",
+        direction: "蛋白质设计、代谢工程、酶工程",
+        keywords: ["生物医药", "代谢工程", "蛋白工程"],
+        tags: ["生物医药", "导师团", "科研转化"],
+        desc: "适合面向生物研发、医药转化、质量管控等方向进行副导师和联合指导场景展示。"
+      },
+      {
+        name: "苏友慧",
+        title: "教授",
+        school: "天津大学",
+        platform: "生物医药交叉平台",
+        center: "生物医药交叉平台",
+        direction: "生物催化、酶分子改造、绿色生物制造",
+        keywords: ["生物催化", "绿色制造", "酶工程"],
+        tags: ["生物医药", "绿色制造", "产教协同"],
+        desc: "适合展示平台在生物催化和生物制造方向的导师协同与交叉培养能力。"
+      },
+      {
+        name: "王佐",
+        title: "教授",
+        school: "天津大学",
+        platform: "生物医药交叉平台",
+        center: "生物医药交叉平台",
+        direction: "生物化工、合成生物学、发酵工程",
+        keywords: ["生物化工", "合成生物学", "发酵工程"],
+        tags: ["生物医药", "生物化工", "联合培养"],
+        desc: "适合匹配生物化工与合成生物学相关课题，支持研究方向展示。"
+      },
+      {
+        name: "罗云庆",
+        title: "副教授",
+        school: "天津大学",
+        platform: "生物医药交叉平台",
+        center: "生物医药交叉平台",
+        direction: "药物递送、功能材料、生物医学应用",
+        keywords: ["药物递送", "功能材料", "生物医学"],
+        tags: ["生物医药", "功能材料", "应用转化"],
+        desc: "适合呈现生物医药与材料交叉的导师匹配结果。"
+      },
+      {
+        name: "吴艳",
+        title: "教授",
+        school: "天津大学",
+        platform: "生物医药交叉平台",
+        center: "生物医药交叉平台",
+        direction: "生物医学工程、智能诊疗、交叉应用",
+        keywords: ["生物医学工程", "智能诊疗", "交叉应用"],
+        tags: ["生物医药", "交叉融合", "导师团"],
+        desc: "适合用于展示生物医学工程与智能诊疗方向的联合指导。"
+      },
+      {
+        name: "张鹏",
+        title: "教授",
+        school: "天津大学",
+        platform: "人工智能+交叉平台",
+        center: "人工智能+交叉平台",
+        direction: "人工智能、大数据、系统建模",
+        keywords: ["人工智能", "大数据", "系统建模"],
+        tags: ["人工智能+", "算法", "系统应用"],
+        desc: "适合匹配大数据采集、智能算法和系统应用类项目。"
+      },
+      {
+        name: "王鹏飞",
+        title: "教授",
+        school: "天津大学",
+        platform: "人工智能+交叉平台",
+        center: "人工智能+交叉平台",
+        direction: "智能计算、机器学习、数据分析",
+        keywords: ["机器学习", "智能计算", "数据分析"],
+        tags: ["人工智能+", "机器学习", "导师匹配"],
+        desc: "适合展示人工智能方向导师团的匹配结果和工作台效果。"
+      },
+      {
+        name: "李琳",
+        title: "副教授",
+        school: "天津大学",
+        platform: "人工智能+交叉平台",
+        center: "人工智能+交叉平台",
+        direction: "智能感知、图像理解、数据智能",
+        keywords: ["智能感知", "图像理解", "数据智能"],
+        tags: ["人工智能+", "图像", "智能感知"],
+        desc: "适合在人工智能+平台下按关键词返回导师结果。"
+      },
+      {
+        name: "严浩",
+        title: "教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        center: "前沿基础物理中心",
+        direction: "凝聚态物理、前沿基础物理研究",
+        keywords: ["凝聚态物理", "基础物理", "前沿物理"],
+        tags: ["物质科学", "基础物理", "中心主任"],
+        desc: "适合作为物质科学平台下前沿基础物理中心的示例导师。"
+      },
+      {
+        name: "任媛",
+        title: "副教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        center: "前沿基础物理中心",
+        direction: "基础物理、交叉材料、实验研究",
+        keywords: ["基础物理", "实验研究", "交叉材料"],
+        tags: ["物质科学", "基础研究", "导师团"],
+        desc: "适合用于展示物质科学平台的交叉研究方向匹配。"
+      },
+      {
+        name: "刘维民",
+        title: "教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        center: "柔性电子与新兴光电子中心",
+        direction: "柔性电子、光电子器件、先进材料",
+        keywords: ["柔性电子", "光电子", "先进材料"],
+        tags: ["物质科学", "柔性电子", "中心主任"],
+        desc: "适合展示柔性电子与新兴光电子方向的导师匹配。"
+      },
+      {
+        name: "罗增平",
+        title: "教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        center: "柔性电子与新兴光电子中心",
+        direction: "光电子材料、器件集成、工程应用",
+        keywords: ["光电子材料", "器件集成", "工程应用"],
+        tags: ["物质科学", "光电子", "工程应用"],
+        desc: "适合匹配光电子材料、器件与应用场景。"
+      },
+      {
+        name: "陈宁",
+        title: "教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        center: "能源材料与催化中心",
+        direction: "能源材料、催化工程、低碳转化",
+        keywords: ["能源材料", "催化工程", "低碳转化"],
+        tags: ["物质科学", "能源材料", "催化"],
+        desc: "适合面向能源材料与催化方向的联合培养与研究展示。"
+      },
+      {
+        name: "郭义胜",
+        title: "教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        center: "能源材料与催化中心",
+        direction: "催化反应、绿色化工、材料转化",
+        keywords: ["催化反应", "绿色化工", "材料转化"],
+        tags: ["物质科学", "绿色化工", "催化"],
+        desc: "适合与材料与化工培养方向联动展示导师匹配结果。"
+      },
+      {
+        name: "刘小鹏",
+        title: "教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        center: "先进制造中心",
+        direction: "先进制造、工艺优化、装备与系统",
+        keywords: ["先进制造", "工艺优化", "装备系统"],
+        tags: ["物质科学", "先进制造", "工艺优化"],
+        desc: "适合服务材料研发—工艺优化—产业应用链条的导师匹配展示。"
+      }
+    ];
+
+    const keywordOptions = [
+      "人工智能",
+      "大数据",
+      "柔性电子",
+      "光电子",
+      "先进制造",
+      "能源材料",
+      "催化",
+      "生物医药",
+      "生物催化",
+      "基础物理"
+    ];
+
+    const planData = {
+      ee: {
+        name: "电子信息",
+        subtitle: "面向电子信息相关方向的培养方案摘要展示",
+        credits: 31,
+        directionsCount: 5,
+        directions: [
+          "集成电路工程",
+          "光学工程",
+          "控制工程",
+          "计算机技术与人工智能",
+          "信息与通信工程"
+        ],
+        goals: [
+          "聚焦电子信息领域关键技术与工程问题",
+          "强化理论基础、系统设计与工程实践能力",
+          "突出学科交叉和服务区域产业需求"
+        ],
+        modules: [
+          "公共学位课",
+          "专业学位课",
+          "专业选修课",
+          "实践与培养环节"
+        ],
+        highlights: [
+          "适合与人工智能+交叉平台联动展示",
+          "可结合来校课程与导师团进行方案推荐",
+          "适合做“输入研究方向 → 输出建议课程与导师”类功能"
+        ]
+      },
+      mc: {
+        name: "材料与化工",
+        subtitle: "面向材料与化工相关方向的培养方案摘要展示",
+        credits: 31,
+        directionsCount: 4,
+        directions: [
+          "前沿功能材料",
+          "智能高分子材料",
+          "现代化工工艺",
+          "低碳催化工程"
+        ],
+        goals: [
+          "围绕材料与化工领域关键需求开展高层次人才培养",
+          "强化材料研发、工艺优化与工程转化能力",
+          "服务区域产业发展与技术创新场景"
+        ],
+        modules: [
+          "公共学位课",
+          "专业学位课",
+          "专业选修课",
+          "科研与实践环节"
+        ],
+        highlights: [
+          "适合与物质科学交叉平台联动展示",
+          "可与能源材料与催化中心、先进制造中心形成映射",
+          "适合做“培养方向 → 推荐中心/导师/课程”类输出"
+        ]
+      }
+    };
+
+    let currentWeek = Object.keys(scheduleData)[0];
+    let currentPlatform = "全部";
+    let currentPlan = "ee";
+
+    const weekTabs = document.getElementById("weekTabs");
+    const scheduleBody = document.getElementById("scheduleBody");
+    const scheduleSummary = document.getElementById("scheduleSummary");
+    const heroTeacherCount = document.getElementById("heroTeacherCount");
+
+    const platformChips = document.getElementById("platformChips");
+    const keywordChips = document.getElementById("keywordChips");
+    const mentorGrid = document.getElementById("mentorGrid");
+    const mentorSearch = document.getElementById("mentorSearch");
+    const mentorCountText = document.getElementById("mentorCountText");
+    const resetMentorBtn = document.getElementById("resetMentorBtn");
+
+    const planContent = document.getElementById("planContent");
+    const planButtons = document.querySelectorAll(".plan-btn");
+
+    function getAllTeacherCount() {
+      return Object.values(scheduleData).reduce((sum, list) => sum + list.length, 0);
+    }
+
+    function renderWeekTabs() {
+      const weeks = Object.keys(scheduleData);
+      weekTabs.innerHTML = weeks.map((week) => `
+        <button
+          type="button"
+          class="seg-btn ${week === currentWeek ? "active" : ""}"
+          data-week="${week}"
+        >${week}</button>
+      `).join("");
+
+      weekTabs.querySelectorAll(".seg-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentWeek = btn.dataset.week;
+          renderWeekTabs();
+          renderSchedule();
+        });
+      });
+    }
+
+    function renderSchedule() {
+      const list = scheduleData[currentWeek] || [];
+
+      scheduleBody.innerHTML = list.map((item) => `
+        <tr>
+          <td><strong>${item.name}</strong></td>
+          <td>${item.school}</td>
+          <td>${item.course}</td>
+          <td><span class="tag tag-blue">${item.task}</span></td>
+          <td>${item.arriveDate}</td>
+          <td>${item.arriveFlight}</td>
+          <td>${item.leaveDate}</td>
+          <td>${item.leaveFlight}</td>
+          <td>${item.stay}</td>
+          <td>${item.nights}</td>
+          <td>
+            <span class="tag ${item.ticket.includes("已通知") ? "tag-green" : "tag-gold"}">
+              ${item.ticket}
+            </span>
+          </td>
+        </tr>
+      `).join("");
+
+      const total = list.length;
+      const tjuCount = list.filter(item => item.school.includes("天津大学")).length;
+      const selfTicketCount = list.filter(item => item.ticket.includes("自行")).length;
+      const totalNights = list.reduce((sum, item) => sum + Number(item.nights || 0), 0);
+
+      scheduleSummary.innerHTML = `
+        <div class="summary-card">
+          <div class="label">本周来校教师</div>
+          <div class="num">${total}</div>
+          <div class="note">当前展示 ${currentWeek} 的授课老师行程信息。</div>
+        </div>
+        <div class="summary-card">
+          <div class="label">天津大学教师</div>
+          <div class="num">${tjuCount}</div>
+          <div class="note">主要展示来校授课与联合培养相关教师信息。</div>
+        </div>
+        <div class="summary-card">
+          <div class="label">累计住宿天数</div>
+          <div class="num">${totalNights}</div>
+          <div class="note">可用于辅助后续住宿、接站和服务安排。</div>
+        </div>
+        <div class="summary-card">
+          <div class="label">需关注条目</div>
+          <div class="num">${selfTicketCount}</div>
+          <div class="note">含自行订票、变更航班等需要继续跟进的信息。</div>
+        </div>
+      `;
+    }
+
+    function getPlatforms() {
+      return ["全部", ...new Set(mentorData.map(item => item.platform))];
+    }
+
+    function renderPlatformChips() {
+      platformChips.innerHTML = getPlatforms().map((platform) => `
+        <button
+          type="button"
+          class="chip ${platform === currentPlatform ? "active" : ""}"
+          data-platform="${platform}"
+        >${platform}</button>
+      `).join("");
+
+      platformChips.querySelectorAll(".chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          currentPlatform = chip.dataset.platform;
+          renderPlatformChips();
+          renderMentors();
+        });
+      });
+    }
+
+    function renderKeywordChips() {
+      keywordChips.innerHTML = keywordOptions.map((keyword) => `
+        <button type="button" class="chip" data-keyword="${keyword}">${keyword}</button>
+      `).join("");
+
+      keywordChips.querySelectorAll(".chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          mentorSearch.value = chip.dataset.keyword;
+          keywordChips.querySelectorAll(".chip").forEach(item => item.classList.remove("active"));
+          chip.classList.add("active");
+          renderMentors();
+        });
+      });
+    }
+
+    function filterMentors() {
+      const searchValue = mentorSearch.value.trim().toLowerCase();
+      return mentorData.filter((item) => {
+        const platformMatch = currentPlatform === "全部" || item.platform === currentPlatform;
+        const keywordText = [
+          item.name,
+          item.title,
+          item.school,
+          item.platform,
+          item.center,
+          item.direction,
+          ...(item.keywords || []),
+          ...(item.tags || [])
+        ].join(" ").toLowerCase();
+
+        const searchMatch = !searchValue || keywordText.includes(searchValue);
+        return platformMatch && searchMatch;
+      });
+    }
+
+    function renderMentors() {
+      const list = filterMentors();
+      mentorCountText.textContent = `共 ${list.length} 位导师`;
+
+      if (!list.length) {
+        mentorGrid.innerHTML = `
+          <div class="card" style="padding: 36px; text-align: center; color: var(--text-soft); grid-column: 1 / -1;">
+            当前没有匹配结果，请更换平台或关键词。<br />
+            后续继续补全导师库后，这里的结果会更完整。
+          </div>
+        `;
+        return;
+      }
+
+      mentorGrid.innerHTML = list.map((item) => `
+        <article class="mentor-card">
+          <h3 class="mentor-name">${item.name}</h3>
+          <div class="mentor-title">${item.title}</div>
+          <div class="mentor-school">${item.school}</div>
+
+          <div class="mentor-badges" style="margin: 14px 0;">
+            <span class="tag tag-blue">${item.center}</span>
+            ${item.tags.map(tag => `<span class="tag tag-gray">${tag}</span>`).join("")}
+          </div>
+
+          <p><strong>研究方向：</strong>${item.direction}</p>
+          <p style="margin-top: 10px;"><strong>关键词：</strong>${item.keywords.join("、")}</p>
+          <p style="margin-top: 10px;">${item.desc}</p>
+        </article>
+      `).join("");
+    }
+
+    mentorSearch.addEventListener("input", () => {
+      keywordChips.querySelectorAll(".chip").forEach(item => item.classList.remove("active"));
+      renderMentors();
+    });
+
+    resetMentorBtn.addEventListener("click", () => {
+      currentPlatform = "全部";
+      mentorSearch.value = "";
+      keywordChips.querySelectorAll(".chip").forEach(item => item.classList.remove("active"));
+      renderPlatformChips();
+      renderMentors();
+    });
+
+    function renderPlan() {
+      const plan = planData[currentPlan];
+      planContent.innerHTML = `
+        <div style="display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; align-items: flex-start; margin-bottom: 22px;">
+          <div>
+            <h3 style="margin: 0; font-size: 30px; line-height: 1.2; color: var(--primary-deep);">${plan.name}</h3>
+            <div style="margin-top: 10px; color: var(--text-soft); font-size: 15px;">${plan.subtitle}</div>
+          </div>
+
+          <div class="plan-kpi-group">
+            <div class="summary-item" style="min-width: 140px;">
+              <div class="label">总学分</div>
+              <div class="num">${plan.credits}</div>
+              <div class="note">培养方案示例值</div>
+            </div>
+            <div class="summary-item" style="min-width: 140px;">
+              <div class="label">培养方向</div>
+              <div class="num">${plan.directionsCount}</div>
+              <div class="note">当前摘要展示数量</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="achievement-grid">
+          <div class="plan-block">
+            <h3>培养方向</h3>
+            <ul style="margin: 0; padding-left: 20px; color: var(--text-soft);">
+              ${plan.directions.map(item => `<li style="margin-top: 8px;">${item}</li>`).join("")}
+            </ul>
+          </div>
+
+          <div class="plan-block">
+            <h3>培养目标摘要</h3>
+            <ul style="margin: 0; padding-left: 20px; color: var(--text-soft);">
+              ${plan.goals.map(item => `<li style="margin-top: 8px;">${item}</li>`).join("")}
+            </ul>
+          </div>
+
+          <div class="plan-block">
+            <h3>课程与培养模块</h3>
+            <ul style="margin: 0; padding-left: 20px; color: var(--text-soft);">
+              ${plan.modules.map(item => `<li style="margin-top: 8px;">${item}</li>`).join("")}
+            </ul>
+          </div>
+
+          <div class="plan-block">
+            <h3>页面展示建议</h3>
+            <ul style="margin: 0; padding-left: 20px; color: var(--text-soft);">
+              ${plan.highlights.map(item => `<li style="margin-top: 8px;">${item}</li>`).join("")}
+            </ul>
+          </div>
+        </div>
+      `;
+    }
+
+    planButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentPlan = btn.dataset.plan;
+        planButtons.forEach(item => item.classList.remove("active"));
+        btn.classList.add("active");
+        renderPlan();
+      });
+    });
+
+    heroTeacherCount.textContent = getAllTeacherCount();
+    renderWeekTabs();
+    renderSchedule();
+    renderPlatformChips();
+    renderKeywordChips();
+    renderMentors();
+    renderPlan();
+  </script>
+</body>
+</html>
