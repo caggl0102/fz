@@ -3,21 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>访客门户 - 福州大学城联合研究生院联合培养服务平台</title>
+  <title>游客入口 - 福州大学城联合研究生院学科交叉联盟智慧展示平台</title>
   <meta
     name="description"
-    content="访客门户，展示平台背景、建设成效、三大学科交叉平台、新闻动态、成果示例和页面入口。"
+    content="面向未录取学生、家长及社会公众的游客端入口，提供平台背景科普、AI智能问答、公开信息导览与隐私边界保护。"
   />
-  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/visitor.css" />
 </head>
-<body class="page-shell">
+
+<body class="visitor-page">
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand" href="index.html">
-        <div class="brand-logo">访</div>
+        <div class="brand-logo">AI+</div>
         <div>
-          <div class="brand-title">访客门户</div>
-          <div class="brand-subtitle">福州大学城联合研究生院联合培养服务平台</div>
+          <div class="brand-title">游客智能问答</div>
+          <div class="brand-subtitle">福州大学城联合研究生院学科交叉联盟智慧展示平台</div>
         </div>
       </a>
 
@@ -30,434 +31,1059 @@
     </div>
   </header>
 
-  <section
-    class="hero"
-    style="
-      background:
-        linear-gradient(180deg, rgba(7, 27, 58, 0.24), rgba(7, 27, 58, 0.88)),
-        linear-gradient(125deg, rgba(12,60,120,0.92), rgba(8,42,88,0.96)),
-        url('assets/images/visitor-hero.jpg') center/cover no-repeat;
-    "
-  >
-    <div class="container hero-inner">
-      <div class="hero-grid">
-        <div>
-          <div class="hero-badge">访客端 · 平台展示 · 新闻浏览 · 信息导览</div>
+  <main>
+    <section class="visitor-hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge">游客入口 · AI 公开问答</div>
           <h1 class="hero-title">
-            面向校外访问与成果展示的
-            <span>访客门户</span>
+            面向学生与家长的
+            <span>AI 科普问答助手</span>
           </h1>
           <p class="hero-desc">
-            主要用于展示平台背景、建设成效、学科交叉平台、代表性成果和新闻动态，
-            更适合外部访客、来宾和初次了解平台的人快速浏览整体信息。
+            针对还未录取的学生、家长及社会公众，提供平台背景、建设方式、
+            交叉培养特色、公开成果与政策信息的智能问答服务。
+            系统会自动识别隐私边界，不开放个人培养方案、成绩、名单、联系方式等内部信息。
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#overview">了解平台概况</a>
-            <a class="btn btn-secondary" href="#entry">查看服务入口</a>
+            <a class="btn btn-primary" href="#visitorQaSection">开始 AI 提问</a>
+            <a class="btn btn-secondary" href="#guideSection">生成参观导览</a>
           </div>
         </div>
 
-        <div class="hero-panel">
-          <h3>访客端定位</h3>
-          <p>这一页主要负责“展示”和“导览”，不像教师端、学生端那样偏工作台，而是更像官网中的公开门户页面。</p>
-
-          <div class="hero-stat-grid">
-            <div class="hero-stat">
-              <div class="num">354</div>
-              <div class="label">2025级招生人数</div>
-            </div>
-            <div class="hero-stat">
-              <div class="num">3</div>
-              <div class="label">三大学科交叉平台</div>
-            </div>
-            <div class="hero-stat">
-              <div class="num">196</div>
-              <div class="label">校本部导师</div>
-            </div>
-            <div class="hero-stat">
-              <div class="num">12</div>
-              <div class="label">大型仪器设备</div>
-            </div>
+        <aside class="hero-ai-card">
+          <div class="hero-ai-top">
+            <span class="ai-dot"></span>
+            <span>AI 游客模式运行中</span>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <div class="container">
-    <div class="quick-grid">
-      <a class="quick-card" href="#overview">
-        <div class="quick-icon">概</div>
-        <h3>平台概况</h3>
-        <p>集中了解平台背景、建设主线和整体发展定位。</p>
-      </a>
-
-      <a class="quick-card" href="#platforms">
-        <div class="quick-icon">台</div>
-        <h3>学科平台</h3>
-        <p>快速浏览物质科学、生物医药、人工智能+ 三个平台。</p>
-      </a>
-
-      <a class="quick-card" href="#news">
-        <div class="quick-icon">新</div>
-        <h3>建设动态</h3>
-        <p>查看联合培养、工作协作会和建设推进相关动态。</p>
-      </a>
-
-      <a class="quick-card" href="#entry">
-        <div class="quick-icon">入</div>
-        <h3>服务入口</h3>
-        <p>可进一步跳转到首页、教师端和学生端页面。</p>
-      </a>
-    </div>
-  </div>
-
-  <section class="section" id="overview">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">平台概况</div>
-          <h2 class="section-title">联合培养平台的建设背景</h2>
-          <p class="section-desc">
-            访客端重点承担“对外展示”的作用，因此这里把背景、定位和建设主线做成更适合浏览的公开版表达。
-          </p>
-        </div>
-      </div>
-
-      <div class="intro-layout">
-        <div class="card intro-main">
-          <p>
-            福州大学城联合研究生院建设以服务国家战略和区域高质量发展为导向，
-            由天津大学、福州大学牵头，福建师范大学、福建农林大学重点参与，
-            整合大学城优质资源，推动教育、科技、人才、产业一体化发展。
-          </p>
-          <p>
-            平台围绕高层次人才培养、学科交叉协同和产教融合，逐步形成以三大学科交叉平台为牵引、
-            以导师团培养和课程协同为抓手、以工程实践和成果转化为支撑的整体建设体系。
-          </p>
-          <p>
-            访客门户主要承担对外介绍、成果展示、新闻传播和功能导览作用，
-            让第一次访问平台的人能够更直观地理解平台在做什么、已经取得了哪些进展。
-          </p>
-        </div>
-
-        <div class="intro-side">
-          <h3>建设主线</h3>
-          <div class="timeline">
-            <div class="timeline-item">
-              <strong>2018</strong>
-              <span>签署在福州合作办学协议，启动高水平合作办学布局。</span>
-            </div>
-            <div class="timeline-item">
-              <strong>2019</strong>
-              <span>天津大学福州办学建设项目获批，校园建设持续推进。</span>
-            </div>
-            <div class="timeline-item">
-              <strong>2023</strong>
-              <span>教育部发函支持建设福州大学城联合研究生院。</span>
-            </div>
-            <div class="timeline-item">
-              <strong>2024—2025</strong>
-              <span>联合培养规模扩大，平台建设、课程协同和导师团机制持续完善。</span>
-            </div>
+          <div class="hero-ai-message">
+            <p>
+              我可以回答平台是什么、为什么建设、如何开展跨校协同、
+              AI+ 如何赋能培养服务等公开问题。
+            </p>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section class="section" id="stats">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">建设成效</div>
-          <h2 class="section-title">阶段性成果概览</h2>
-          <p class="section-desc">
-            这里按访客最容易理解的方式，用大数字加简短说明展示建设成效。
-          </p>
-        </div>
-      </div>
-
-      <div class="stats-grid">
-        <div class="stat-card">
-          <div class="stat-label">2025级招生</div>
-          <div class="stat-number">354</div>
-          <div class="stat-note">用于展示平台当前联合培养规模和持续增长态势。</div>
-        </div>
-
-        <div class="stat-card">
-          <div class="stat-label">导师团结构</div>
-          <div class="stat-number">196 / 85 / 23</div>
-          <div class="stat-note">分别对应校本部导师、地方高校和科研院所副导师、行业企业导师。</div>
-        </div>
-
-        <div class="stat-card">
-          <div class="stat-label">师资引育</div>
-          <div class="stat-number">23 / 9 / 43</div>
-          <div class="stat-note">已引进学术带头人 23 名、全职青年科学家 9 名，累计招收博士后 43 名。</div>
-        </div>
-
-        <div class="stat-card">
-          <div class="stat-label">平台支撑</div>
-          <div class="stat-number">12</div>
-          <div class="stat-note">分析测试中心已有 12 台大型仪器设备正式运行。</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="platforms">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">学科平台</div>
-          <h2 class="section-title">三大学科交叉平台</h2>
-          <p class="section-desc">
-            访客端更适合用“卡片 + 标签”的方式展示平台结构，清晰、直观，也更像正式官网。
-          </p>
-        </div>
-      </div>
-
-      <div class="platform-grid">
-        <article class="platform-card">
-          <div class="platform-icon">物</div>
-          <h3>物质科学交叉平台</h3>
-          <p>聚焦材料研发、工艺优化和产业应用，服务福建新材料与先进制造发展需求。</p>
-          <div class="chip-list">
-            <span class="chip">柔性电子与新兴光电子中心</span>
-            <span class="chip">先进制造中心</span>
-            <span class="chip">能源材料与催化中心</span>
-            <span class="chip">前沿基础物理中心</span>
+          <div class="hero-ai-safe">
+            <strong>隐私保护边界</strong>
+            <span>不回答个人成绩、具体学生培养方案、内部名单、导师联系方式等非公开问题。</span>
           </div>
-        </article>
+        </aside>
 
-        <article class="platform-card">
-          <div class="platform-icon">医</div>
-          <h3>生物医药交叉平台</h3>
-          <p>围绕生物研发、医药转化和质量管控，服务福建生物医药产业集群发展需求。</p>
-          <div class="chip-list">
-            <span class="chip">生物研发</span>
-            <span class="chip">医药转化</span>
-            <span class="chip">质量管控</span>
-          </div>
-        </article>
-
-        <article class="platform-card">
-          <div class="platform-icon">AI</div>
-          <h3>人工智能+交叉平台</h3>
-          <p>围绕大数据采集、智能算法和系统应用，服务电子信息和数字产业发展场景。</p>
-          <div class="chip-list">
-            <span class="chip">大数据采集</span>
-            <span class="chip">智能算法</span>
-            <span class="chip">系统应用</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="news">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">建设动态</div>
-          <h2 class="section-title">近期新闻与工作动态</h2>
-          <p class="section-desc">
-            访客端适合把新闻做成一块“主新闻 + 列表新闻”的结构，观感会更像高校门户。
-          </p>
-        </div>
-      </div>
-
-      <div class="news-layout">
-        <article class="news-main">
-          <div class="date">重点动态</div>
-          <h3>围绕联合研究生院学生培养机制与联合培养安排持续推进工作协同</h3>
-          <p>
-            通过学生培养工作研讨、协作会议和建设推进材料，
-            平台逐步形成了更清晰的背景表达、培养模式展示和服务页面结构。
-          </p>
-        </article>
-
-        <div class="news-list">
-          <article class="news-item">
-            <div class="meta">2025 · 学生培养工作研讨</div>
-            <h4>围绕培养机制、招生情况和联合培养安排开展专题研讨</h4>
-            <p>为平台首页、教师端和访客端提供了较完整的内容依据和展示口径。</p>
+        <div class="hero-stats">
+          <article class="hero-stat">
+            <div class="hero-stat-label">公开问答场景</div>
+            <div class="hero-stat-value">8</div>
+            <div class="hero-stat-note">覆盖平台背景、建设方式、培养特色、政策科普、成果展示等方向。</div>
           </article>
 
-          <article class="news-item">
-            <div class="meta">2025 · 工作协作会</div>
-            <h4>围绕课程安排、培养衔接和联培建议持续推进协同机制</h4>
-            <p>联合培养工作从早期探索逐步走向更体系化的运行方式。</p>
+          <article class="hero-stat">
+            <div class="hero-stat-label">隐私边界识别</div>
+            <div class="hero-stat-value">4</div>
+            <div class="hero-stat-note">自动拦截成绩、名单、个人方案、联系方式等非公开信息。</div>
           </article>
 
-          <article class="news-item">
-            <div class="meta">2024—2025 · 联培扩面</div>
-            <h4>联合培养规模逐步扩大，平台展示与服务支撑同步完善</h4>
-            <p>访客端页面也以此为基础，形成更完整的公开门户展示逻辑。</p>
+          <article class="hero-stat">
+            <div class="hero-stat-label">智能导览路径</div>
+            <div class="hero-stat-value">5</div>
+            <div class="hero-stat-note">面向考生、家长、合作单位、社会公众与政策关注者生成导览。</div>
+          </article>
+
+          <article class="hero-stat">
+            <div class="hero-stat-label">游客回答模式</div>
+            <div class="hero-stat-value">公开</div>
+            <div class="hero-stat-note">只输出科普类、公开类、介绍类内容，保障平台数据安全。</div>
           </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="achievements">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">成果示例</div>
-          <h2 class="section-title">代表性成果展示</h2>
-          <p class="section-desc">
-            按前面的要求，这里仍然做成文字成果卡片，不放图片，保持正式和规整。
-          </p>
-        </div>
-      </div>
-
-      <div class="achievement-grid">
-        <article class="achievement-card">
-          <div class="achievement-type">期刊论文</div>
-          <h3>Ultrafast low-temperature pervaporation desalination with photo-responsive covalent organic framework membranes</h3>
-          <div class="achievement-meta">Nature Water</div>
-          <p>可作为材料与分离技术方向的代表性成果，用于展示平台科研水平与学术影响力。</p>
-        </article>
-
-        <article class="achievement-card">
-          <div class="achievement-type">期刊论文</div>
-          <h3>Two-dimensional mixed tetrahedral-octahedral hybrid perovskites with coexisting ferroelectricity and intralayer antiferromagnetism</h3>
-          <div class="achievement-meta">Nature Synthesis</div>
-          <p>可用于展示物质科学交叉平台在前沿材料与化学方向的高水平成果。</p>
-        </article>
-
-        <article class="achievement-card">
-          <div class="achievement-type">期刊论文</div>
-          <h3>Delocalized electrolyte design enables 600 Wh kg−1 lithium metal pouch cells</h3>
-          <div class="achievement-meta">Nature</div>
-          <p>适合放在能源材料、储能和工程应用相关成果区中进行展示。</p>
-        </article>
-
-        <article class="achievement-card">
-          <div class="achievement-type">期刊论文</div>
-          <h3>Divergent Access to E- or Z-Trisubstituted Medium-sized Cycloalkenes by Pd-Catalyzed Cycloaddition</h3>
-          <div class="achievement-meta">Nature Chemistry</div>
-          <p>用于体现平台在化学与交叉研究方向的代表性学术成果。</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="entry">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">服务入口</div>
-          <h2 class="section-title">继续浏览平台其他页面</h2>
-          <p class="section-desc">
-            访客端的最后一块可以直接承担“页面导流”功能，把人引到首页、教师端和学生端。
-          </p>
-        </div>
-      </div>
-
-      <div class="entry-grid">
-        <article class="entry-card">
-          <div class="entry-icon">首</div>
-          <h3>首页</h3>
-          <p>查看平台总览、建设成效、学科平台、培养特色、新闻动态和成果示例。</p>
-          <a class="entry-link" href="index.html">进入首页</a>
-        </article>
-
-        <article class="entry-card">
-          <div class="entry-icon">教</div>
-          <h3>教师入口</h3>
-          <p>查看授课提醒、导师团匹配、培养方案输出和咨询分析预留模块。</p>
-          <a class="entry-link" href="teacher.html">进入教师端</a>
-        </article>
-
-        <article class="entry-card">
-          <div class="entry-icon">学</div>
-          <h3>学生入口</h3>
-          <p>查看通知公告、课程安排、培养进度、导师团信息和办事服务入口。</p>
-          <a class="entry-link" href="student.html">进入学生端</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="faq">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <div class="section-kicker">常见问题</div>
-          <h2 class="section-title">访客快速问答</h2>
-          <p class="section-desc">
-            这一块适合放一些对外展示时常被问到的问题，让访客更容易快速理解平台。
-          </p>
-        </div>
-      </div>
-
-      <div class="faq-wrap">
-        <div class="faq-item active">
-          <button class="faq-btn" type="button">
-            <span>访客端和首页有什么区别？</span>
-            <span>＋</span>
-          </button>
-          <div class="faq-answer">
-            首页更像完整门户，内容更全；访客端则更偏向“公开浏览”和“导览”，适合来宾、校外访问者和初次了解平台的人快速查看。
+    <section class="page-section scope-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">PUBLIC SCOPE</div>
+            <h2 class="section-title">游客端开放内容边界</h2>
+            <p class="section-desc">
+              游客端不是学生系统，也不是教师工作台。它更像一个面向社会公众的 AI 科普窗口，
+              帮助外部访问者理解平台定位、建设背景与学科交叉培养理念。
+            </p>
           </div>
         </div>
 
-        <div class="faq-item">
-          <button class="faq-btn" type="button">
-            <span>访客端需要登录吗？</span>
-            <span>＋</span>
-          </button>
-          <div class="faq-answer">
-            这版代码默认不做登录逻辑，主要承担公开展示页面作用。后续如果你要做权限控制，也可以继续扩。
+        <div class="scope-grid">
+          <article class="scope-card allow">
+            <div class="scope-icon">可</div>
+            <h3>可以回答</h3>
+            <p>平台背景、建设意义、交叉培养模式、AI+ 赋能方向、公开成果、政策科普、访客导览。</p>
+          </article>
+
+          <article class="scope-card deny">
+            <div class="scope-icon">禁</div>
+            <h3>不开放回答</h3>
+            <p>学生个人培养方案、成绩、排名、名单、内部文件、导师私人联系方式、未公开招生数据。</p>
+          </article>
+
+          <article class="scope-card ai">
+            <div class="scope-icon">AI</div>
+            <h3>AI 赋能方式</h3>
+            <p>通过问题识别、意图分类、边界判断、结构化答复和个性化导览，提升游客了解效率。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section qa-section" id="visitorQaSection">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">AI Q&A</div>
+            <h2 class="section-title">AI 游客智能问答</h2>
+            <p class="section-desc">
+              输入你想了解的问题，系统会模拟 AI 识别咨询意图，并在公开信息范围内生成回答。
+              如果问题涉及隐私或内部数据，系统会自动给出边界提示。
+            </p>
           </div>
         </div>
 
-        <div class="faq-item">
-          <button class="faq-btn" type="button">
-            <span>后面还能继续加新闻详情页或成果详情页吗？</span>
-            <span>＋</span>
-          </button>
-          <div class="faq-answer">
-            可以。这一版已经把访客端的结构搭好了，后面你可以继续拆成详情页、列表页或接数据库内容。
+        <div class="qa-layout">
+          <aside class="qa-input-card">
+            <div class="panel-title">向 AI 提问</div>
+            <p class="qa-input-desc">
+              可以询问平台是什么、为什么建设、有哪些培养特色、AI+ 如何赋能、游客能了解哪些内容等。
+            </p>
+
+            <textarea
+              class="qa-input"
+              id="visitorQuestion"
+              rows="10"
+              placeholder="请输入你的问题。"
+            ></textarea>
+
+            <div class="panel-actions">
+              <button id="visitorAskBtn" class="action-btn primary" type="button">AI 智能回答</button>
+              <button id="visitorResetBtn" class="action-btn secondary" type="button">清空</button>
+            </div>
+
+            <div class="panel-note">
+              游客模式会自动进行隐私边界识别。涉及个人培养方案、成绩、名单、导师联系方式等内容时，
+              AI 只会给出公开合规的说明和建议。
+            </div>
+          </aside>
+
+          <section class="qa-results-frame">
+            <div class="qa-results-head">
+              <div>
+                <h3 id="visitorAnswerTitle">等待 AI 回答</h3>
+                <p id="visitorAnswerSubtitle">输入问题后，AI 回答将在这里显示。</p>
+              </div>
+              <span class="count-pill" id="visitorAnswerBadge">未提问</span>
+            </div>
+
+            <div class="qa-results-scroll" id="visitorAnswerScroll">
+              <div class="empty-state">
+                <div class="empty-icon">AI</div>
+                <h3>请输入公开咨询问题</h3>
+                <p>
+                  AI 将识别你的问题类型，输出平台科普回答、相关关键词、
+                  推荐继续了解内容和隐私边界提示。
+                </p>
+              </div>
+            </div>
+
+            <div class="loading-layer" id="visitorLoadingLayer" aria-hidden="true">
+              <div class="loading-box">
+                <div class="spinner"></div>
+                <div class="loading-title">AI 正在生成公开答复</div>
+                <div class="loading-desc">正在识别问题意图、隐私边界与可公开回答范围</div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section guide-section" id="guideSection">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">SMART GUIDE</div>
+            <h2 class="section-title">AI 访客导览路径生成</h2>
+            <p class="section-desc">
+              输入你的身份和关注点，系统会生成一条适合你的公开信息浏览路径。
+              例如考生、家长、合作单位或社会公众可以获得不同的了解顺序。
+            </p>
           </div>
         </div>
 
-        <div class="faq-item">
-          <button class="faq-btn" type="button">
-            <span>这页适合拿来做最后展示吗？</span>
-            <span>＋</span>
-          </button>
-          <div class="faq-answer">
-            适合。它的风格更偏正式官网和对外展示页面，和教师端、学生端配合起来会比较完整。
-          </div>
+        <div class="guide-layout">
+          <aside class="guide-input-card">
+            <div class="panel-title">输入访问需求</div>
+            <p class="guide-input-desc">
+              可描述你的身份、关注点和想了解的内容。
+            </p>
+
+            <textarea
+              class="guide-input"
+              id="guideInput"
+              rows="8"
+              placeholder="例如：我是家长，想了解这个平台的建设背景和孩子未来能获得什么培养资源。"
+            ></textarea>
+
+            <div class="panel-actions">
+              <button id="guideGenerateBtn" class="action-btn primary" type="button">生成导览路径</button>
+              <button id="guideResetBtn" class="action-btn secondary" type="button">清空</button>
+            </div>
+
+            <div class="panel-note">
+              导览结果仅面向公开展示内容，不涉及学生个人信息、内部培养方案或非公开管理数据。
+            </div>
+          </aside>
+
+          <section class="guide-results-frame">
+            <div class="guide-results-head">
+              <div>
+                <h3 id="guideResultTitle">等待生成导览路径</h3>
+                <p id="guideResultSubtitle">输入访问需求后，AI 导览结果将在这里显示。</p>
+              </div>
+              <span class="count-pill" id="guideResultBadge">未生成</span>
+            </div>
+
+            <div class="guide-results-scroll" id="guideResultsScroll">
+              <div class="empty-state">
+                <div class="empty-icon">GO</div>
+                <h3>请输入访问需求</h3>
+                <p>
+                  系统将生成建议浏览顺序、重点关注内容和可继续追问的问题。
+                </p>
+              </div>
+            </div>
+
+            <div class="loading-layer" id="guideLoadingLayer" aria-hidden="true">
+              <div class="loading-box">
+                <div class="spinner"></div>
+                <div class="loading-title">AI 正在规划访客导览</div>
+                <div class="loading-desc">正在分析身份、关注点和公开信息路径</div>
+              </div>
+            </div>
+          </section>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div>
-        <div class="footer-brand">访客门户</div>
-        <div>福州大学城联合研究生院联合培养服务平台</div>
+    <section class="page-section insight-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">VISITOR INSIGHT</div>
+            <h2 class="section-title">AI 访客关注点洞察</h2>
+            <p class="section-desc">
+              模拟 AI 对游客公开咨询进行聚类分析，展示外部访问者最关注的问题类型，
+              方便平台后续优化公开展示内容。
+            </p>
+          </div>
+        </div>
+
+        <div class="insight-grid">
+          <article class="insight-card">
+            <div class="insight-head">
+              <h3>公开咨询主题占比</h3>
+              <span>模拟分析</span>
+            </div>
+
+            <div class="bar-list">
+              <div class="bar-row">
+                <div class="bar-info">
+                  <span>平台背景与建设意义</span>
+                  <strong>28%</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 28%"></div></div>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-info">
+                  <span>培养特色与导师协同</span>
+                  <strong>24%</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 24%"></div></div>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-info">
+                  <span>AI+ 平台功能</span>
+                  <strong>19%</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 19%"></div></div>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-info">
+                  <span>报考与公开信息边界</span>
+                  <strong>16%</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 16%"></div></div>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-info">
+                  <span>成果展示与政策科普</span>
+                  <strong>13%</strong>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 13%"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="insight-card privacy-card">
+            <div class="insight-head">
+              <h3>AI 隐私保护策略</h3>
+              <span>游客模式</span>
+            </div>
+
+            <div class="privacy-list">
+              <div class="privacy-item">
+                <strong>身份边界</strong>
+                <span>默认访问者为未登录游客，不调用学生端和教师端个人数据。</span>
+              </div>
+              <div class="privacy-item">
+                <strong>内容边界</strong>
+                <span>只回答公开介绍、科普说明、政策背景和平台建设类问题。</span>
+              </div>
+              <div class="privacy-item">
+                <strong>风险边界</strong>
+                <span>涉及成绩、名单、个人方案、联系方式时自动转为合规提示。</span>
+              </div>
+              <div class="privacy-item">
+                <strong>导览边界</strong>
+                <span>导览路径只推荐公开模块，不暴露内部系统入口和管理数据。</span>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
+    </section>
+  </main>
 
-      <div class="footer-links">
-        <a href="index.html">首页</a>
-        <a href="teacher.html">教师入口</a>
-        <a href="student.html">学生入口</a>
-        <a href="#overview">平台概况</a>
-        <a href="#entry">服务入口</a>
-      </div>
-    </div>
-  </footer>
+  <script>
+    const VISITOR_QA_CASES = [
+      {
+        id: "platform-background",
+        title: "平台背景科普",
+        category: "平台背景",
+        status: "可公开回答",
+        questions: [
+          "这个平台是什么",
+          "福州大学城联合研究生院是什么",
+          "学科交叉联盟智慧展示平台是做什么的"
+        ],
+        keywords: ["平台", "是什么", "背景", "联合研究生院", "学科交叉", "智慧展示", "介绍"],
+        answer:
+          "这是一个面向福州大学城联合研究生院学科交叉联盟的智慧展示平台，主要用于展示联合培养背景、学科交叉平台建设、跨校协同培养模式和 AI+ 赋能服务。游客端重点承担科普介绍功能，帮助未录取学生、家长和社会公众快速理解平台定位。",
+        points: [
+          "平台定位：展示联合培养和学科交叉建设成果。",
+          "服务对象：游客端主要面向考生、家长和社会公众。",
+          "展示重点：平台背景、建设方式、特色培养范式和公开成果。",
+          "AI 作用：通过智能问答降低公众理解成本。"
+        ],
+        next: [
+          "继续了解平台为什么要建设。",
+          "继续了解跨校联合培养如何开展。",
+          "继续了解游客端为什么不开放个人培养方案。"
+        ],
+        boundary:
+          "游客端只提供公开科普信息，不显示学生个人培养方案、成绩、导师联系方式或内部管理数据。"
+      },
+      {
+        id: "construction-mode",
+        title: "建设方式说明",
+        category: "建设模式",
+        status: "可公开回答",
+        questions: [
+          "平台是怎么建设的",
+          "联合培养怎么开展",
+          "天津大学和福州高校怎么协同"
+        ],
+        keywords: ["建设", "怎么建", "建设方式", "联合培养", "协同", "天津大学", "福州大学", "福建农林大学", "福建师范大学", "资源共享"],
+        answer:
+          "平台强调跨校资源协同和学科交叉融合，围绕天津大学与福州高校之间的课程、导师、平台资源和实践场景进行连接。游客可以理解为：通过跨校课程、导师团协同、平台资源共享和 AI 服务，把不同学校的优势资源组织起来，支撑研究生联合培养。",
+        points: [
+          "课程协同：展示跨校课程、来榕授课和公开教学资源。",
+          "导师协同：体现跨校导师团共同指导的培养理念。",
+          "平台协同：围绕人工智能+、生物医药、物质科学等方向组织资源。",
+          "服务协同：用 AI 问答、智能导览和公开信息分析提升服务效率。"
+        ],
+        next: [
+          "继续了解跨校导师团是什么。",
+          "继续了解 AI+ 如何赋能平台。",
+          "继续了解游客能看到哪些公开内容。"
+        ],
+        boundary:
+          "具体学生分配到哪位导师、具体培养方案和内部排课信息属于非公开内容，游客端不直接展示。"
+      },
+      {
+        id: "ai-empowerment",
+        title: "AI+ 赋能说明",
+        category: "AI 赋能",
+        status: "可公开回答",
+        questions: [
+          "AI在这个平台里有什么作用",
+          "AI+怎么赋能",
+          "游客端怎么体现AI"
+        ],
+        keywords: ["AI", "人工智能", "AI+", "赋能", "智能", "问答", "导览", "分析"],
+        answer:
+          "AI 在游客端主要体现为三个方面：第一，智能问答，帮助游客快速理解平台背景和建设方式；第二，边界识别，自动判断问题是否涉及隐私或内部数据；第三，智能导览，根据不同访客身份生成公开信息浏览路径。",
+        points: [
+          "智能问答：把平台介绍从静态页面变成可交互问答。",
+          "隐私识别：遇到成绩、名单、个人方案等问题自动提示边界。",
+          "导览生成：根据考生、家长、合作单位等不同角色推荐浏览路径。",
+          "关注洞察：模拟分析游客最关心的公开问题类型。"
+        ],
+        next: [
+          "可以询问游客端为什么不能查看培养方案。",
+          "可以询问平台建设背景。",
+          "可以让 AI 生成一条访客导览路径。"
+        ],
+        boundary:
+          "AI 游客模式不调用学生端个人数据，也不生成具体学生培养方案。"
+      },
+      {
+        id: "cultivation-feature",
+        title: "特色培养范式科普",
+        category: "培养特色",
+        status: "可公开回答",
+        questions: [
+          "这个平台有什么培养特色",
+          "特色培养范式是什么",
+          "跨校导师团是什么"
+        ],
+        keywords: ["培养特色", "特色培养", "培养范式", "导师团", "跨校导师", "交叉培养", "人才培养"],
+        answer:
+          "平台展示的培养特色可以概括为跨校协同、学科交叉、导师团指导和平台化支撑。游客可以理解为：学生不是只依赖单一课程或单一导师，而是在跨校课程、跨学科平台和导师团协作下获得更综合的培养支持。",
+        points: [
+          "跨校协同：整合不同高校的课程、导师和平台资源。",
+          "学科交叉：围绕人工智能+、生物医药、物质科学等方向开展融合培养。",
+          "导师团指导：强调多导师共同参与培养建议和科研训练。",
+          "平台支撑：通过实验平台、课程平台和 AI 服务提升培养效率。"
+        ],
+        next: [
+          "继续了解人工智能+平台方向。",
+          "继续了解生物医药和物质科学方向。",
+          "继续了解游客端可以看到哪些公开成果。"
+        ],
+        boundary:
+          "游客端只能解释培养模式和理念，不提供具体学生个人培养计划。"
+      },
+      {
+        id: "public-outcomes",
+        title: "建设成效与成果展示说明",
+        category: "建设成效",
+        status: "可公开回答",
+        questions: [
+          "平台有什么建设成效",
+          "有哪些成果展示",
+          "能看到发表成果吗"
+        ],
+        keywords: ["建设成效", "成果", "发表", "论文", "新闻", "政策", "成效", "案例"],
+        answer:
+          "游客端可以展示公开范围内的建设成效，例如平台基本情况、公开新闻、政策文件、代表性成果示例和学科交叉建设案例。这类内容适合做成模块化展示，帮助外部访问者建立整体认识。",
+        points: [
+          "基本信息：介绍平台定位、建设背景和服务对象。",
+          "建设成效：展示公开的项目进展、平台建设和协同成果。",
+          "特色范式：介绍跨校导师团、联合培养和学科交叉理念。",
+          "成果示例：展示公开发表成果、新闻报道或政策关联。"
+        ],
+        next: [
+          "继续了解首页应该展示哪些模块。",
+          "继续了解政策文件如何放到页面中。",
+          "继续了解 AI 如何帮助游客理解成果。"
+        ],
+        boundary:
+          "未公开论文全文、内部项目材料和学生个人成果不在游客端直接开放。"
+      },
+      {
+        id: "privacy-boundary",
+        title: "游客端隐私边界说明",
+        category: "隐私保护",
+        status: "边界提示",
+        questions: [
+          "为什么不能看培养方案",
+          "能不能查学生成绩",
+          "能不能给我导师联系方式",
+          "能不能看录取名单"
+        ],
+        keywords: ["个人培养方案", "培养方案", "成绩", "排名", "名单", "录取名单", "联系方式", "电话", "导师联系方式", "学生信息", "内部"],
+        answer:
+          "游客端面向未登录公众访问者，因此不能开放学生个人培养方案、成绩、名单、排名、导师联系方式或内部管理数据。这是为了保护学生隐私、导师信息安全和平台内部数据安全。游客端可以回答平台背景、建设方式、培养特色等公开问题。",
+        points: [
+          "个人培养方案属于学生培养过程信息，不适合游客端公开。",
+          "成绩、排名、名单等属于个人或内部管理数据。",
+          "导师私人联系方式不应通过游客端公开。",
+          "如果是已录取学生，应通过学生端或学院正式渠道咨询。"
+        ],
+        next: [
+          "可以改问平台有哪些培养特色。",
+          "可以改问跨校导师团的公开介绍。",
+          "可以改问游客能了解哪些公开信息。"
+        ],
+        boundary:
+          "该问题已触发隐私边界识别，AI 只提供公开合规说明。"
+      },
+      {
+        id: "admission-public",
+        title: "报考与公开信息咨询",
+        category: "报考科普",
+        status: "可公开回答",
+        questions: [
+          "还没录取可以了解什么",
+          "家长能看什么",
+          "报考前能了解哪些信息"
+        ],
+        keywords: ["报考", "录取", "家长", "未录取", "考生", "招生", "了解", "公开信息"],
+        answer:
+          "未录取学生和家长可以通过游客端了解平台背景、培养理念、学科方向、公开成果、政策背景和 AI+ 服务方式。涉及具体招生计划、录取名单、分数线、个人培养安排等内容，应以学校或学院正式发布的信息为准。",
+        points: [
+          "适合了解：平台定位、建设背景、培养特色和公开成果。",
+          "适合了解：人工智能+、生物医药、物质科学等交叉方向。",
+          "需要正式渠道确认：招生计划、录取名单、分数线和报到安排。",
+          "游客端不替代招生系统或学院正式通知。"
+        ],
+        next: [
+          "继续了解平台背景。",
+          "继续了解培养特色。",
+          "继续了解游客端信息边界。"
+        ],
+        boundary:
+          "游客端不提供实时招生结果、录取名单或个人录取状态查询。"
+      },
+      {
+        id: "campus-life",
+        title: "公共校园与学习资源科普",
+        category: "公共资源",
+        status: "可公开回答",
+        questions: [
+          "学生未来能使用哪些资源",
+          "有什么实验平台",
+          "福州这边有什么学习资源"
+        ],
+        keywords: ["资源", "实验", "平台", "图书馆", "学习", "福州", "校园", "设备", "公共资源"],
+        answer:
+          "游客端可以概括介绍公开层面的学习和科研资源，例如学科交叉平台、实验实践场景、课程资源和公开校园服务信息。但具体预约权限、设备使用规则、个人课程安排等内容，需要学生登录对应系统或通过学院渠道确认。",
+        points: [
+          "可公开介绍：学科交叉平台和资源共享理念。",
+          "可公开介绍：课程、实验、科研训练等培养支撑方向。",
+          "需登录确认：大型仪器预约、个人课程、具体实验流程。",
+          "需正式通知确认：校园服务开放时间和实时安排。"
+        ],
+        next: [
+          "继续了解跨校实验资源共享。",
+          "继续了解 AI 如何辅助学生端服务。",
+          "继续了解游客端与学生端有什么区别。"
+        ],
+        boundary:
+          "游客端不处理具体设备预约、个人课程安排或实时校园管理事项。"
+      }
+    ];
 
-  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+    const VISITOR_FALLBACK = {
+      id: "fallback",
+      title: "通用公开问答",
+      category: "综合咨询",
+      status: "需进一步明确",
+      questions: [],
+      keywords: [],
+      answer:
+        "我暂时没有识别到非常明确的问题类型。游客端可以回答平台背景、建设方式、培养特色、AI+ 赋能、公开成果和隐私边界等内容。你可以补充说明想了解的是平台介绍、培养模式、政策背景还是公开资源。",
+      points: [
+        "可提问平台是什么、为什么建设。",
+        "可提问跨校联合培养如何开展。",
+        "可提问游客端能看什么、不能看什么。",
+        "可提问 AI+ 在平台里有什么作用。"
+      ],
+      next: [
+        "请补充你的身份，例如考生、家长、合作单位或社会公众。",
+        "请补充你关注的是平台背景、培养特色、成果展示还是隐私边界。"
+      ],
+      boundary:
+        "如问题涉及个人培养方案、成绩、名单或内部数据，游客端不会直接回答。"
+    };
 
-  <script src="assets/js/site.js"></script>
+    const GUIDE_CASES = [
+      {
+        id: "parent",
+        keywords: ["家长", "孩子", "培养", "未来", "资源", "安全", "就业"],
+        title: "家长访客导览路径",
+        subtitle: "适合关注培养资源、平台背景和孩子成长支持的家长。",
+        steps: [
+          {
+            title: "第一步：了解平台建设背景",
+            desc: "先理解福州大学城联合研究生院学科交叉联盟为什么建设，以及它服务什么类型的人才培养目标。"
+          },
+          {
+            title: "第二步：了解特色培养范式",
+            desc: "重点查看跨校导师团、联合培养、学科交叉平台和课程协同等内容。"
+          },
+          {
+            title: "第三步：了解 AI+ 赋能服务",
+            desc: "查看平台如何通过智能问答、培养服务和信息导览提升学生培养体验。"
+          },
+          {
+            title: "第四步：关注公开成果和政策背景",
+            desc: "通过公开新闻、政策文件和成果示例理解平台建设价值。"
+          }
+        ],
+        questions: [
+          "这个平台能给学生带来什么培养资源？",
+          "跨校导师团是什么意思？",
+          "游客端为什么不能查看具体学生培养方案？"
+        ]
+      },
+      {
+        id: "candidate",
+        keywords: ["考生", "报考", "录取", "研究生", "专业", "方向", "选择"],
+        title: "考生访客导览路径",
+        subtitle: "适合想了解平台定位、交叉方向和公开培养特色的考生。",
+        steps: [
+          {
+            title: "第一步：先看平台基本介绍",
+            desc: "了解平台服务对象、建设目标和学科交叉联盟定位。"
+          },
+          {
+            title: "第二步：查看交叉学科方向",
+            desc: "重点了解人工智能+、生物医药、物质科学等交叉培养方向。"
+          },
+          {
+            title: "第三步：理解联合培养方式",
+            desc: "了解跨校课程、导师团协同和平台资源共享的大致机制。"
+          },
+          {
+            title: "第四步：回到正式招生渠道核对信息",
+            desc: "招生计划、录取名单、分数线和报名要求应以学校正式通知为准。"
+          }
+        ],
+        questions: [
+          "这个平台适合哪些研究方向？",
+          "人工智能+ 方向主要体现在哪里？",
+          "未录取学生可以通过游客端了解什么？"
+        ]
+      },
+      {
+        id: "partner",
+        keywords: ["合作", "企业", "高校", "单位", "共建", "资源", "项目"],
+        title: "合作单位访客导览路径",
+        subtitle: "适合关注平台共建、资源协同和成果转化的外部单位。",
+        steps: [
+          {
+            title: "第一步：了解平台建设目标",
+            desc: "先查看平台服务学科交叉、联合培养和区域创新的总体定位。"
+          },
+          {
+            title: "第二步：查看平台资源类型",
+            desc: "关注课程资源、导师资源、实验平台和公开成果展示。"
+          },
+          {
+            title: "第三步：理解 AI+ 服务场景",
+            desc: "关注智能问答、需求分析、导览生成和数据洞察等公开服务能力。"
+          },
+          {
+            title: "第四步：形成合作咨询问题",
+            desc: "可围绕课程共建、平台实践、产业导师、成果转化等方向继续咨询。"
+          }
+        ],
+        questions: [
+          "平台如何支持校企协同？",
+          "学科交叉联盟有哪些公开资源？",
+          "AI+ 服务可以如何支持合作展示？"
+        ]
+      },
+      {
+        id: "policy",
+        keywords: ["政策", "教育强国", "文件", "新闻", "建设成效", "背景"],
+        title: "政策关注者导览路径",
+        subtitle: "适合关注教育政策、建设背景和平台成效的访问者。",
+        steps: [
+          {
+            title: "第一步：查看政策背景",
+            desc: "从教育强国、学科交叉融合、人工智能+ 等政策背景理解平台建设意义。"
+          },
+          {
+            title: "第二步：查看建设目标",
+            desc: "关注平台如何围绕人才培养、学科交叉和区域协同展开建设。"
+          },
+          {
+            title: "第三步：查看建设成效",
+            desc: "通过公开成果、新闻、案例和平台展示内容理解阶段性成果。"
+          },
+          {
+            title: "第四步：查看 AI 赋能展示",
+            desc: "理解平台如何用 AI 改造传统静态展示和咨询服务。"
+          }
+        ],
+        questions: [
+          "平台建设和教育强国有什么关系？",
+          "学科交叉融合为什么重要？",
+          "建设成效可以展示哪些公开内容？"
+        ]
+      }
+    ];
+
+    const GUIDE_FALLBACK = {
+      id: "general",
+      title: "通用游客导览路径",
+      subtitle: "适合首次访问平台、尚未明确关注点的游客。",
+      steps: [
+        {
+          title: "第一步：了解平台是什么",
+          desc: "先阅读平台定位、建设背景和服务对象。"
+        },
+        {
+          title: "第二步：了解为什么建设",
+          desc: "继续查看政策背景、学科交叉需求和联合培养价值。"
+        },
+        {
+          title: "第三步：了解如何培养",
+          desc: "重点查看跨校导师团、课程协同和平台资源共享等公开介绍。"
+        },
+        {
+          title: "第四步：体验 AI 问答",
+          desc: "通过游客端 AI 问答继续提问，快速获得公开范围内的解释。"
+        }
+      ],
+      questions: [
+        "这个平台是什么？",
+        "游客端可以了解哪些内容？",
+        "为什么不能查看具体学生培养方案？"
+      ]
+    };
+
+    function escapeHTML(value) {
+      return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    function normalize(text) {
+      return String(text || "").replace(/\s+/g, "").toLowerCase();
+    }
+
+    function findBestCase(inputText, cases, fallback) {
+      const query = normalize(inputText);
+
+      if (!query) {
+        return fallback;
+      }
+
+      let best = fallback;
+      let bestScore = 0;
+
+      cases.forEach((item) => {
+        let score = 0;
+
+        item.keywords.forEach((keyword) => {
+          const key = normalize(keyword);
+          if (query.includes(key)) {
+            score += 5;
+          }
+          if (key.includes(query) && query.length >= 3) {
+            score += 2;
+          }
+        });
+
+        item.questions.forEach((question) => {
+          const q = normalize(question);
+          if (query.includes(q) || q.includes(query)) {
+            score += 12;
+          }
+        });
+
+        if (score > bestScore) {
+          bestScore = score;
+          best = item;
+        }
+      });
+
+      return best;
+    }
+
+    function renderList(items, className) {
+      return `
+        <ul class="${className}">
+          ${items.map((item) => `<li>${escapeHTML(item)}</li>`).join("")}
+        </ul>
+      `;
+    }
+
+    function initVisitorQa() {
+      const input = document.getElementById("visitorQuestion");
+      const askBtn = document.getElementById("visitorAskBtn");
+      const resetBtn = document.getElementById("visitorResetBtn");
+      const title = document.getElementById("visitorAnswerTitle");
+      const subtitle = document.getElementById("visitorAnswerSubtitle");
+      const badge = document.getElementById("visitorAnswerBadge");
+      const scroll = document.getElementById("visitorAnswerScroll");
+      const loading = document.getElementById("visitorLoadingLayer");
+
+      if (!input || !askBtn || !resetBtn || !title || !subtitle || !badge || !scroll || !loading) {
+        return;
+      }
+
+      let timer = null;
+
+      function renderAnswer(data, rawQuestion) {
+        title.textContent = data.title;
+        subtitle.textContent = `AI 已识别为「${data.category}」类问题，回答范围：${data.status}`;
+        badge.textContent = data.status;
+
+        scroll.innerHTML = `
+          <div class="answer-output">
+            <section class="answer-section answer-highlight">
+              <div class="answer-label">你的问题</div>
+              <p>${escapeHTML(rawQuestion.trim() || "未输入具体问题，已生成通用公开问答说明。")}</p>
+            </section>
+
+            <div class="answer-dim-grid">
+              <article class="answer-dim-card">
+                <span>问题类型</span>
+                <strong>${escapeHTML(data.category)}</strong>
+                <p>AI 根据语义关键词进行游客咨询归类。</p>
+              </article>
+
+              <article class="answer-dim-card">
+                <span>回答权限</span>
+                <strong>${escapeHTML(data.status)}</strong>
+                <p>游客端只输出公开、科普和介绍性内容。</p>
+              </article>
+            </div>
+
+            <section class="answer-section">
+              <div class="answer-label">AI 公开答复</div>
+              <p>${escapeHTML(data.answer)}</p>
+            </section>
+
+            <section class="answer-section">
+              <div class="answer-label">重点理解</div>
+              ${renderList(data.points, "answer-bullet-list")}
+            </section>
+
+            <section class="answer-section">
+              <div class="answer-label">可以继续追问</div>
+              <div class="next-question-list">
+                ${data.next.map((item) => `<span>${escapeHTML(item)}</span>`).join("")}
+              </div>
+            </section>
+
+            <section class="answer-section boundary-section">
+              <div class="answer-label">游客模式边界</div>
+              <p>${escapeHTML(data.boundary)}</p>
+            </section>
+          </div>
+        `;
+
+        scroll.scrollTop = 0;
+      }
+
+      function showLoading() {
+        loading.classList.add("show");
+        loading.setAttribute("aria-hidden", "false");
+        askBtn.disabled = true;
+        resetBtn.disabled = true;
+      }
+
+      function hideLoading() {
+        loading.classList.remove("show");
+        loading.setAttribute("aria-hidden", "true");
+        askBtn.disabled = false;
+        resetBtn.disabled = false;
+      }
+
+      function ask() {
+        const text = input.value;
+        const data = findBestCase(text, VISITOR_QA_CASES, VISITOR_FALLBACK);
+
+        clearTimeout(timer);
+        showLoading();
+
+        timer = setTimeout(() => {
+          hideLoading();
+          renderAnswer(data, text);
+        }, 1050);
+      }
+
+      function reset() {
+        clearTimeout(timer);
+        hideLoading();
+        input.value = "";
+        title.textContent = "等待 AI 回答";
+        subtitle.textContent = "输入问题后，AI 回答将在这里显示。";
+        badge.textContent = "未提问";
+
+        scroll.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">AI</div>
+            <h3>请输入公开咨询问题</h3>
+            <p>
+              AI 将识别你的问题类型，输出平台科普回答、相关关键词、
+              推荐继续了解内容和隐私边界提示。
+            </p>
+          </div>
+        `;
+      }
+
+      askBtn.addEventListener("click", ask);
+      resetBtn.addEventListener("click", reset);
+    }
+
+    function initGuide() {
+      const input = document.getElementById("guideInput");
+      const generateBtn = document.getElementById("guideGenerateBtn");
+      const resetBtn = document.getElementById("guideResetBtn");
+      const title = document.getElementById("guideResultTitle");
+      const subtitle = document.getElementById("guideResultSubtitle");
+      const badge = document.getElementById("guideResultBadge");
+      const scroll = document.getElementById("guideResultsScroll");
+      const loading = document.getElementById("guideLoadingLayer");
+
+      if (!input || !generateBtn || !resetBtn || !title || !subtitle || !badge || !scroll || !loading) {
+        return;
+      }
+
+      let timer = null;
+
+      function findGuide(text) {
+        const query = normalize(text);
+
+        if (!query) {
+          return GUIDE_FALLBACK;
+        }
+
+        let best = GUIDE_FALLBACK;
+        let bestScore = 0;
+
+        GUIDE_CASES.forEach((item) => {
+          let score = 0;
+
+          item.keywords.forEach((keyword) => {
+            const key = normalize(keyword);
+            if (query.includes(key)) {
+              score += 5;
+            }
+          });
+
+          if (score > bestScore) {
+            bestScore = score;
+            best = item;
+          }
+        });
+
+        return best;
+      }
+
+      function renderGuide(data, rawInput) {
+        title.textContent = data.title;
+        subtitle.textContent = data.subtitle;
+        badge.textContent = "已生成";
+
+        scroll.innerHTML = `
+          <div class="guide-output">
+            <section class="guide-section-card guide-highlight">
+              <div class="guide-label">访问需求</div>
+              <p>${escapeHTML(rawInput.trim() || "未输入具体访问需求，已生成通用游客导览。")}</p>
+            </section>
+
+            <section class="guide-section-card">
+              <div class="guide-label">推荐浏览顺序</div>
+              <div class="guide-step-list">
+                ${data.steps
+                  .map((step, index) => {
+                    return `
+                      <article class="guide-step-card">
+                        <div class="guide-step-index">${String(index + 1).padStart(2, "0")}</div>
+                        <div>
+                          <h4>${escapeHTML(step.title)}</h4>
+                          <p>${escapeHTML(step.desc)}</p>
+                        </div>
+                      </article>
+                    `;
+                  })
+                  .join("")}
+              </div>
+            </section>
+
+            <section class="guide-section-card">
+              <div class="guide-label">建议继续向 AI 提问</div>
+              <div class="next-question-list">
+                ${data.questions.map((item) => `<span>${escapeHTML(item)}</span>`).join("")}
+              </div>
+            </section>
+
+            <section class="guide-section-card boundary-section">
+              <div class="guide-label">导览边界</div>
+              <p>该导览只推荐公开展示内容，不进入学生端、教师端或内部管理系统。</p>
+            </section>
+          </div>
+        `;
+
+        scroll.scrollTop = 0;
+      }
+
+      function showLoading() {
+        loading.classList.add("show");
+        loading.setAttribute("aria-hidden", "false");
+        generateBtn.disabled = true;
+        resetBtn.disabled = true;
+      }
+
+      function hideLoading() {
+        loading.classList.remove("show");
+        loading.setAttribute("aria-hidden", "true");
+        generateBtn.disabled = false;
+        resetBtn.disabled = false;
+      }
+
+      function generate() {
+        const text = input.value;
+        const data = findGuide(text);
+
+        clearTimeout(timer);
+        showLoading();
+
+        timer = setTimeout(() => {
+          hideLoading();
+          renderGuide(data, text);
+        }, 1000);
+      }
+
+      function reset() {
+        clearTimeout(timer);
+        hideLoading();
+        input.value = "";
+        title.textContent = "等待生成导览路径";
+        subtitle.textContent = "输入访问需求后，AI 导览结果将在这里显示。";
+        badge.textContent = "未生成";
+
+        scroll.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">GO</div>
+            <h3>请输入访问需求</h3>
+            <p>
+              系统将生成建议浏览顺序、重点关注内容和可继续追问的问题。
+            </p>
+          </div>
+        `;
+      }
+
+      generateBtn.addEventListener("click", generate);
+      resetBtn.addEventListener("click", reset);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      initVisitorQa();
+      initGuide();
+    });
+  </script>
 </body>
 </html>

@@ -8,7 +8,7 @@
     name="description"
     content="福州大学城联合研究生院联合培养服务平台首页，采用六屏整页滚动展示平台概况、培养特色、学科平台、建设动态、成果示例与服务入口。"
   />
-  <link rel="stylesheet" href="assets/css/home-v1.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
 </head>
 <body class="home-page">
   <header class="topbar">
@@ -84,7 +84,7 @@
           <article class="hero-kpi-card">
             <div class="kpi-label">平台支撑能力</div>
             <div class="kpi-value">12</div>
-            <div class="kpi-note">分析测试中心大型设备已正式投入运行。</div>
+            <div class="kpi-note">大型仪器设备已正式投入运行并持续支撑科研服务。</div>
           </article>
         </div>
 
@@ -114,7 +114,7 @@
     </section>
 
     <!-- 第2屏 -->
-    <section class="home-screen screen-light">
+    <section class="home-screen screen-light screen-overview-v2">
       <div class="container screen-shell">
         <div class="screen-head center">
           <div class="section-kicker">平台概况</div>
@@ -144,12 +144,12 @@
               以工程实践和成果转化为支撑的整体建设体系。
             </p>
 
-            <p>
-              这一屏负责回答三个问题：
-              <span class="text-accent">为什么建</span>、
-              <span class="text-accent">怎么建</span>、
-              <span class="text-accent">目前建到了什么阶段</span>。
-            </p>
+            <div class="overview-keyline">
+              <span>国家战略导向</span>
+              <span>多校协同参与</span>
+              <span>学科交叉牵引</span>
+              <span>产教融合支撑</span>
+            </div>
           </article>
 
           <article class="panel-card overview-timeline">
@@ -469,14 +469,14 @@
         clearTimeout(unlockTimer);
         unlockTimer = setTimeout(() => {
           locked = false;
-        }, 780);
+        }, 760);
       }
 
       function handleWheel(event) {
         if (!desktop.matches) return;
         event.preventDefault();
         if (locked) return;
-        if (Math.abs(event.deltaY) < 18) return;
+        if (Math.abs(event.deltaY) < 16) return;
 
         lockScroll();
 

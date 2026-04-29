@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>学生服务大厅 - 福州大学城联合研究生院联合培养服务平台</title>
+  <meta
+    name="description"
+    content="学生服务大厅，展示通知公告、课程安排、培养进度、导师团信息和常用办事服务入口。"
+  />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body class="page-shell">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-logo">学</div>
+        <div>
+          <div class="brand-title">学生服务大厅</div>
+          <div class="brand-subtitle">福州大学城联合研究生院联合培养服务平台</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a href="teacher.html">教师入口</a>
+        <a class="nav-current" href="student.html">学生入口</a>
+        <a href="visitor.html">游客入口</a>
+      </nav>
+    </div>
+  </header>
+
+  <section
+    class="hero"
+    style="
+      background:
+        linear-gradient(180deg, rgba(7, 27, 58, 0.24), rgba(7, 27, 58, 0.9)),
+        linear-gradient(125deg, rgba(12,60,120,0.92), rgba(8,42,88,0.96)),
+        url('assets/images/student-hero.jpg') center/cover no-repeat;
+    "
+  >
+    <div class="container hero-inner">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge">学生端 · 联合培养 · 课程服务 · 成长支持</div>
+          <h1 class="hero-title">
+            面向联合培养研究生的
+            <span>学生服务大厅</span>
+          </h1>
+          <p class="hero-desc">
+            把通知公告、课程安排、培养进度、导师团信息和办事入口整合到同一个界面里，
+            更适合做正式平台展示，也方便后续继续扩展。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#course">查看课程安排</a>
+            <a class="btn btn-secondary" href="#service">查看办事服务</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <h3>当前展示口径</h3>
+          <p>这一版先重点做学生端页面的美观展示和功能结构，后续补真实数据时，直接替换下面的数组即可。</p>
+
+          <div class="hero-stat-grid">
+            <div class="hero-stat">
+              <div class="num">354</div>
+              <div class="label">2025级招生人数</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">3</div>
+              <div class="label">三大学科交叉平台</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">31</div>
+              <div class="label">培养方案总学分示例</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">4</div>
+              <div class="label">学生端核心服务板块</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="quick-grid">
+      <a class="quick-card" href="#notice">
+        <div class="quick-icon">知</div>
+        <h3>通知公告</h3>
+        <p>集中展示联合培养相关通知、课程安排提醒和阶段性事项。</p>
+      </a>
+
+      <a class="quick-card" href="#course">
+        <div class="quick-icon">课</div>
+        <h3>课程安排</h3>
+        <p>按周查看课程、授课教师、地点和学习提示。</p>
+      </a>
+
+      <a class="quick-card" href="#progress">
+        <div class="quick-icon">进</div>
+        <h3>培养进度</h3>
+        <p>展示从选课、开题到中期、答辩的关键节点。</p>
+      </a>
+
+      <a class="quick-card" href="#service">
+        <div class="quick-icon">办</div>
+        <h3>办事服务</h3>
+        <p>整合报到、住宿、选课、导师沟通和实践环节入口。</p>
+      </a>
+    </div>
+  </div>
+
+  <section class="section" id="notice">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">通知公告</div>
+          <h2 class="section-title">学生通知与近期安排</h2>
+          <p class="section-desc">
+            这块先做成正式门户风格的公告区，后面你可以继续把真实通知一条条替换进去。
+          </p>
+        </div>
+      </div>
+
+      <div class="notice-layout">
+        <article class="notice-main">
+          <div class="date">置顶通知</div>
+          <h3>2025级联合培养研究生入学后培养与课程安排提示</h3>
+          <p>
+            围绕课程学习、导师团协同指导、跨校选课、实践环节与阶段考核等内容，
+            学生可在本平台集中查看阶段性培养任务和相关服务入口。
+          </p>
+        </article>
+
+        <div class="notice-list">
+          <article class="notice-item">
+            <div class="meta">通知一</div>
+            <h4>联合培养课程以线下为主，线上为辅</h4>
+            <p>建议学生及时关注来校授课安排、地点变化和任课教师行程提醒，避免错过课程衔接。</p>
+          </article>
+
+          <article class="notice-item">
+            <div class="meta">通知二</div>
+            <h4>导师团培养模式正式实施</h4>
+            <p>主导师由天津大学导师担任，副导师由参建高校导师及行业导师协同参与培养。</p>
+          </article>
+
+          <article class="notice-item">
+            <div class="meta">通知三</div>
+            <h4>培养方案、课程结构和环节要求可在学生端统一查看</h4>
+            <p>学生可按专业方向快速查看培养目标、课程模块、实践要求与阶段节点。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="course">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">课程安排</div>
+          <h2 class="section-title">本周课程安排</h2>
+          <p class="section-desc">
+            这里先做成学生端最容易展示效果的一块：按周查看课程名称、教师、地点和提示信息。
+          </p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="segmented" id="weekTabs"></div>
+      </div>
+
+      <div class="course-layout">
+        <aside class="course-summary">
+          <h3>本周学习概览</h3>
+          <div class="summary-list" id="courseSummary"></div>
+        </aside>
+
+        <div class="course-grid" id="courseGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="progress">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">培养进度</div>
+          <h2 class="section-title">联合培养路径总览</h2>
+          <p class="section-desc">
+            先按正式平台的思路，把学生最关心的阶段性节点做成时间线展示，后面也方便继续细化。
+          </p>
+        </div>
+      </div>
+
+      <div class="progress-layout">
+        <div class="progress-card">
+          <h3>培养流程时间线</h3>
+          <div class="timeline" style="padding-left: 0;">
+            <div class="summary-item">
+              <div class="label">阶段一</div>
+              <div class="note">报到与入学适应：完成报到、住宿、课程了解、导师初步沟通与平台使用熟悉。</div>
+            </div>
+            <div class="summary-item">
+              <div class="label">阶段二</div>
+              <div class="note">课程学习与方向确认：根据培养方案完成课程学习，逐步明确研究方向和导师团协同指导方式。</div>
+            </div>
+            <div class="summary-item">
+              <div class="label">阶段三</div>
+              <div class="note">开题与中期检查：围绕课题设计、研究路径、实验与实践安排推进培养过程管理。</div>
+            </div>
+            <div class="summary-item">
+              <div class="label">阶段四</div>
+              <div class="note">成果形成与学位申请：完成论文、实践、阶段成果积累，并根据要求进入答辩与学位申请流程。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-card">
+          <h3>学生重点关注事项</h3>
+          <div class="timeline" style="padding-left: 0;">
+            <div class="summary-item">
+              <div class="label">课程学分</div>
+              <div class="note">当前两套培养方案示例均按总学分不少于 31 学分展示，后续可继续细化到具体课程。</div>
+            </div>
+            <div class="summary-item">
+              <div class="label">导师团沟通</div>
+              <div class="note">建议学生区分主导师、副导师与行业导师的沟通场景，提高联合培养协同效率。</div>
+            </div>
+            <div class="summary-item">
+              <div class="label">实践与科研并重</div>
+              <div class="note">要及时关注工程实践、科研训练、分析测试平台与产业对接相关机会。</div>
+            </div>
+            <div class="summary-item">
+              <div class="label">阶段节点留痕</div>
+              <div class="note">后续可以继续接入开题、中期、答辩等提醒功能，把学生端做得更完整。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mentor">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">导师团</div>
+          <h2 class="section-title">可查看的导师团示例</h2>
+          <p class="section-desc">
+            学生端不做过重的筛选，采用“平台切换 + 关键词搜索”的轻量版本，页面会更干净。
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <div class="toolbar" style="justify-content: space-between;">
+          <div class="segmented" id="platformTabs"></div>
+          <input
+            type="text"
+            id="mentorSearch"
+            placeholder="搜索导师姓名、方向、平台关键词"
+            style="width: 280px; max-width: 100%; height: 44px; border-radius: 14px; border: 1px solid #d8e2f0; background: #fff; padding: 0 14px; outline: none;"
+          />
+        </div>
+
+        <div class="mentor-grid" id="mentorGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="service">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">办事服务</div>
+          <h2 class="section-title">学生常用服务入口</h2>
+          <p class="section-desc">
+            这里先做成服务大厅风格的卡片区，后续你想接跳转链接或者表单入口都很方便。
+          </p>
+        </div>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon">宿</div>
+          <h3>报到与住宿</h3>
+          <p>集中查看报到须知、宿舍安排、入住时间和相关生活服务信息。</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">选</div>
+          <h3>课程与选课</h3>
+          <p>查看课程安排、培养方向对应课程和阶段性学习建议。</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">导</div>
+          <h3>导师沟通</h3>
+          <p>查看导师团信息、研究方向标签和联合培养中的指导关系说明。</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">研</div>
+          <h3>科研与实验</h3>
+          <p>面向联合培养场景展示平台资源、实验支持和分析测试能力入口。</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">实</div>
+          <h3>实践环节</h3>
+          <p>服务工程实践、企业实践、科研训练和阶段性培养任务管理。</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">答</div>
+          <h3>开题到答辩</h3>
+          <p>后续可继续接入开题、中期、预答辩和正式答辩的流程提示。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">常见问题</div>
+          <h2 class="section-title">学生常见问答</h2>
+          <p class="section-desc">
+            这块可以先当静态展示区，后续也能与你准备补的咨询分析模块形成联动。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-wrap">
+        <div class="faq-item active">
+          <button class="faq-btn" type="button">
+            <span>联合培养学生平时在哪里上课？</span>
+            <span>＋</span>
+          </button>
+          <div class="faq-answer">
+            当前页面按“原则上全程在福州培养、课程以线下为主、线上为辅”的思路展示，
+            后续你可以把具体学院、地点和课程安排继续补充进去。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" type="button">
+            <span>导师团模式下应该怎么理解主导师和副导师？</span>
+            <span>＋</span>
+          </button>
+          <div class="faq-answer">
+            页面当前按“主导师 + 副导师 + 行业导师”的联合培养思路展示，
+            后续可以把每位学生实际对应的导师关系进一步接进去。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" type="button">
+            <span>培养方案在哪里看？</span>
+            <span>＋</span>
+          </button>
+          <div class="faq-answer">
+            你可以在学生端继续增加“培养方案”入口，也可以直接沿用教师端那套培养方案摘要模块做学生版简化展示。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" type="button">
+            <span>后面还能继续加咨询、工单或智能问答吗？</span>
+            <span>＋</span>
+          </button>
+          <div class="faq-answer">
+            可以，这一版已经把页面骨架做得比较规整了，后续你要加咨询记录、问答入口或者智能分析，都可以在这个基础上继续扩。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">学生服务大厅</div>
+        <div>福州大学城联合研究生院联合培养服务平台</div>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="#notice">通知公告</a>
+        <a href="#course">课程安排</a>
+        <a href="#mentor">导师团</a>
+        <a href="#service">办事服务</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+  <script src="assets/js/site.js"></script>
+  <script>
+    const courseData = {
+      "第1周": [
+        {
+          day: "周一",
+          course: "高等光学",
+          teacher: "吕且妮 / 戴海涛",
+          place: "教学楼 A201",
+          type: "线下课程",
+          note: "建议提前查看教材与课堂要求。"
+        },
+        {
+          day: "周二",
+          course: "现代光谱技术",
+          teacher: "姚桥峰 / 汪天洋",
+          place: "教学楼 B305",
+          type: "线下课程",
+          note: "适合与实验和研究方向结合学习。"
+        },
+        {
+          day: "周三",
+          course: "计算机网络研究热点问题",
+          teacher: "邱铁 / 周晓波 / 徐天一",
+          place: "教学楼 C406",
+          type: "线下课程",
+          note: "课程内容偏前沿，建议同步整理专题笔记。"
+        },
+        {
+          day: "周四",
+          course: "信息光学",
+          teacher: "张红霞",
+          place: "教学楼 A308",
+          type: "线下课程",
+          note: "建议关注课程与光电子方向的关联。"
+        },
+        {
+          day: "周五",
+          course: "天线理论与技术",
+          teacher: "李敏",
+          place: "教学楼 B202",
+          type: "线下课程",
+          note: "适合电子信息方向学生重点关注。"
+        },
+        {
+          day: "周六",
+          course: "现代测试信号处理",
+          teacher: "张福民",
+          place: "实验楼 301",
+          type: "专题课程",
+          note: "可与工程实践和实验分析环节结合。"
+        }
+      ],
+      "第2周": [
+        {
+          day: "周一",
+          course: "中国马克思主义与当代",
+          teacher: "张巍",
+          place: "公共教学楼 101",
+          type: "公共课程",
+          note: "注意课堂签到与阶段性作业要求。"
+        },
+        {
+          day: "周二",
+          course: "多媒体信息分析与检索（全英文）",
+          teacher: "冀中",
+          place: "教学楼 C302",
+          type: "专业课程",
+          note: "建议提前准备英文阅读和术语积累。"
+        },
+        {
+          day: "周三",
+          course: "硅基光子学基础与前沿",
+          teacher: "程振洲",
+          place: "实验楼 205",
+          type: "专题课程",
+          note: "适合与柔性电子、新兴光电子方向联动学习。"
+        },
+        {
+          day: "周四",
+          course: "高级环境工程原理",
+          teacher: "王灿",
+          place: "教学楼 B210",
+          type: "专业课程",
+          note: "建议配合案例分析理解工程原理。"
+        },
+        {
+          day: "周五",
+          course: "光电子研究方法论",
+          teacher: "胡明列",
+          place: "实验楼 109",
+          type: "研究方法课",
+          note: "建议同步思考个人课题设计与方法路径。"
+        }
+      ]
+    };
+
+    const mentorData = [
+      {
+        name: "叶卉",
+        title: "教授",
+        school: "天津大学",
+        platform: "生物医药交叉平台",
+        tags: ["生物医药", "代谢工程", "蛋白工程"],
+        direction: "蛋白质设计、代谢工程、酶工程",
+        desc: "适合生物医药相关方向学生查看研究方向与导师团信息。"
+      },
+      {
+        name: "苏友慧",
+        title: "教授",
+        school: "天津大学",
+        platform: "生物医药交叉平台",
+        tags: ["生物催化", "绿色制造", "酶工程"],
+        direction: "生物催化、酶分子改造、绿色生物制造",
+        desc: "适合生物制造、生物催化方向学生进行导师了解。"
+      },
+      {
+        name: "张鹏",
+        title: "教授",
+        school: "天津大学",
+        platform: "人工智能+交叉平台",
+        tags: ["人工智能", "大数据", "系统建模"],
+        direction: "人工智能、大数据、系统建模",
+        desc: "适合人工智能、计算机技术及相关方向学生查看。"
+      },
+      {
+        name: "王鹏飞",
+        title: "教授",
+        school: "天津大学",
+        platform: "人工智能+交叉平台",
+        tags: ["机器学习", "智能计算", "数据分析"],
+        direction: "智能计算、机器学习、数据分析",
+        desc: "适合人工智能+平台相关方向学生参考。"
+      },
+      {
+        name: "刘维民",
+        title: "教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        tags: ["柔性电子", "光电子", "先进材料"],
+        direction: "柔性电子、光电子器件、先进材料",
+        desc: "适合对柔性电子与新兴光电子方向感兴趣的学生查看。"
+      },
+      {
+        name: "陈宁",
+        title: "教授",
+        school: "天津大学",
+        platform: "物质科学交叉平台",
+        tags: ["能源材料", "催化", "低碳转化"],
+        direction: "能源材料、催化工程、低碳转化",
+        desc: "适合材料与化工、能源相关方向学生查看。"
+      }
+    ];
+
+    let currentWeek = Object.keys(courseData)[0];
+    let currentPlatform = "全部";
+
+    const weekTabs = document.getElementById("weekTabs");
+    const courseSummary = document.getElementById("courseSummary");
+    const courseGrid = document.getElementById("courseGrid");
+
+    const platformTabs = document.getElementById("platformTabs");
+    const mentorSearch = document.getElementById("mentorSearch");
+    const mentorGrid = document.getElementById("mentorGrid");
+
+    function renderWeekTabs() {
+      const weeks = Object.keys(courseData);
+      weekTabs.innerHTML = weeks.map((week) => `
+        <button
+          type="button"
+          class="seg-btn ${week === currentWeek ? "active" : ""}"
+          data-week="${week}"
+        >${week}</button>
+      `).join("");
+
+      weekTabs.querySelectorAll(".seg-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentWeek = btn.dataset.week;
+          renderWeekTabs();
+          renderCourseSection();
+        });
+      });
+    }
+
+    function renderCourseSection() {
+      const list = courseData[currentWeek] || [];
+      const courseCount = list.length;
+      const specialCount = list.filter(item => item.type.includes("专题") || item.type.includes("研究")).length;
+      const offlineCount = list.filter(item => item.type.includes("线下")).length;
+
+      courseSummary.innerHTML = `
+        <div class="summary-item">
+          <div class="label">本周课程数</div>
+          <div class="num">${courseCount}</div>
+          <div class="note">当前展示 ${currentWeek} 的课程安排。</div>
+        </div>
+        <div class="summary-item">
+          <div class="label">线下课程</div>
+          <div class="num">${offlineCount}</div>
+          <div class="note">当前页面按线下为主、线上为辅的模式展示。</div>
+        </div>
+        <div class="summary-item">
+          <div class="label">专题类课程</div>
+          <div class="num">${specialCount}</div>
+          <div class="note">适合体现联合培养中的前沿性和交叉性。</div>
+        </div>
+      `;
+
+      courseGrid.innerHTML = list.map((item) => `
+        <article class="course-card">
+          <div class="course-day">${item.day}</div>
+          <h4 style="font-size: 22px; line-height: 1.3;">${item.course}</h4>
+          <div class="course-meta">任课教师：${item.teacher}</div>
+          <div class="course-meta">上课地点：${item.place}</div>
+          <div style="margin-bottom: 12px;">
+            <span class="tag ${item.type.includes("线下") ? "tag-green" : "tag-blue"}">${item.type}</span>
+          </div>
+          <p>${item.note}</p>
+        </article>
+      `).join("");
+    }
+
+    function getPlatforms() {
+      return ["全部", ...new Set(mentorData.map(item => item.platform))];
+    }
+
+    function renderPlatformTabs() {
+      platformTabs.innerHTML = getPlatforms().map((platform) => `
+        <button
+          type="button"
+          class="seg-btn ${platform === currentPlatform ? "active" : ""}"
+          data-platform="${platform}"
+        >${platform}</button>
+      `).join("");
+
+      platformTabs.querySelectorAll(".seg-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentPlatform = btn.dataset.platform;
+          renderPlatformTabs();
+          renderMentors();
+        });
+      });
+    }
+
+    function renderMentors() {
+      const keyword = mentorSearch.value.trim().toLowerCase();
+
+      const list = mentorData.filter((item) => {
+        const platformMatch = currentPlatform === "全部" || item.platform === currentPlatform;
+        const text = [
+          item.name,
+          item.title,
+          item.school,
+          item.platform,
+          item.direction,
+          ...(item.tags || [])
+        ].join(" ").toLowerCase();
+
+        const keywordMatch = !keyword || text.includes(keyword);
+        return platformMatch && keywordMatch;
+      });
+
+      if (!list.length) {
+        mentorGrid.innerHTML = `
+          <div class="card" style="padding: 36px; text-align: center; color: var(--text-soft); grid-column: 1 / -1;">
+            当前没有匹配结果，请更换平台或搜索关键词。
+          </div>
+        `;
+        return;
+      }
+
+      mentorGrid.innerHTML = list.map((item) => `
+        <article class="mentor-card">
+          <h3 class="mentor-name">${item.name}</h3>
+          <div class="mentor-title">${item.title}</div>
+          <div class="mentor-school">${item.school}</div>
+
+          <div class="mentor-badges" style="margin: 14px 0;">
+            <span class="tag tag-blue">${item.platform}</span>
+            ${item.tags.map(tag => `<span class="tag tag-gold">${tag}</span>`).join("")}
+          </div>
+
+          <p><strong>研究方向：</strong>${item.direction}</p>
+          <p style="margin-top: 10px;">${item.desc}</p>
+        </article>
+      `).join("");
+    }
+
+    mentorSearch.addEventListener("input", renderMentors);
+
+    renderWeekTabs();
+    renderCourseSection();
+    renderPlatformTabs();
+    renderMentors();
+  </script>
+</body>
+</html>
